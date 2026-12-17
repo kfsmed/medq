@@ -9,7 +9,7 @@
 <script>(function(){var d=document.documentElement;try{var v=JSON.parse(localStorage.getItem("medq.v1.theme")||"null");var k=v==="dark"||(v!=="light"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);d.setAttribute("data-theme",k?"dark":"light");}catch(e){d.setAttribute("data-theme","light");}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <meta name="description" content="Interactive medical question bank with training, timed exam and revision modes.">
 <meta name="referrer" content="no-referrer">
 <title>MedQore — Medical Question Bank</title>
@@ -621,6 +621,31 @@ button.kp{cursor:pointer}
 .qcodelbl{font-weight:600}
 .qcode{font-weight:700;padding:1px 7px;border-radius:6px;background:rgba(0,0,0,.06);user-select:all}
 .scorepill{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:99px;font-size:.8rem;background:rgba(0,0,0,.06)}
+
+/* ===== calm pass: fewer default "AI" tells (keeps the original look) ===== */
+:root{
+  --font-display:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-sans:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --radius-lg:12px; --radius-md:10px;
+}
+h1{font-weight:700;letter-spacing:-.01em}
+h2,h3{font-weight:600;letter-spacing:0}
+.card,.module{box-shadow:none}
+.module:hover{box-shadow:none;border-color:var(--border-strong)}
+/* module cards: no tinted letter squares, the subject pills already say it */
+.module .mglyphs{display:none}
+.module .mtop{justify-content:flex-end}
+/* quick exam: a normal card, not a dark block competing with the modules */
+.quick,.quick:not(.inline){background:var(--surface);border-color:var(--border);color:var(--text)}
+.quick h2,.quick h3,.quick:not(.inline) h2{color:var(--text)}
+.quick .qicon,.quick:not(.inline) .qicon{background:var(--accent-soft);color:var(--accent)}
+.quick .stepper,.quick:not(.inline) .stepper{background:var(--surface);border-color:var(--border-input);color:var(--text)}
+.quick .stepper button,.quick:not(.inline) .stepper button{color:var(--accent)}
+.quick .btn-pri,.quick:not(.inline) .btn-pri{background:var(--brand);color:var(--on-brand)}
+/* spacing rhythm: tight inside, roomier between sections */
+.hero{padding:8px 0 6px}
+.hero h1{margin-bottom:6px}
+.wrap.stack>section+section{margin-top:12px}
 </style>
 </head>
 <body>
@@ -695,8 +720,8 @@ const I18N = {
     "dur.s": "{s} s", "dur.m": "{m} min", "dur.ms": "{m} min {s} s",
     "mode.exam": "Exam", "mode.revise": "Revision", "mode.train": "Practice",
     // home
-    "home.eyebrow": "Medical question bank", "home.h1": "Practise, test yourself, and revise what you missed.",
-    "home.sub": "{q} across {t} topics. No sign-in: your progress stays in this browser.",
+    "home.eyebrow": "Medical question bank", "home.h1": "Study the practical, one question at a time.",
+    "home.sub": "Solve, then come back to the ones you got wrong.", "home.report": "Every question has a report button. Your eye on any mistake makes the bank more accurate for everyone.",
     "home.unfinishedExam": "Unfinished exam", "home.unfinishedExamSub": "{a} of {n} answered · {left} left. The timer keeps running while you are away.", "home.resumeExam": "Resume exam",
     "home.unfinishedTrain": "Unfinished practice session", "home.unfinishedRevise": "Unfinished revision session", "home.answeredOf": "{a} of {n} answered",
     "home.trainEyebrow": "Training", "home.trainDesc": "Instant feedback, explanations, memory tricks. Move freely between questions.", "home.trainBtn": "Start practising",
@@ -799,8 +824,8 @@ const I18N = {
     "q.count": "{n} أسئلة", "q.count1": "سؤال واحد",
     "dur.s": "{s} ث", "dur.m": "{m} د", "dur.ms": "{m} د {s} ث",
     "mode.exam": "امتحان", "mode.revise": "مراجعة", "mode.train": "تدريب",
-    "home.eyebrow": "بنك أسئلة طبية", "home.h1": "تدرّب، واختبر نفسك، وراجع ما أخطأت فيه.",
-    "home.sub": "{q} في {t} مواضيع. بدون تسجيل دخول: تقدّمك محفوظ في هذا المتصفح.",
+    "home.eyebrow": "بنك أسئلة طبية", "home.h1": "ذاكر العملي سؤال سؤال.",
+    "home.sub": "حلّ، وارجع للأسئلة اللي غلطت فيها.", "home.report": "كل سؤال تحته زرار بلاغ. عينك على أي غلطة بتخلّي البنك أدق للكل.",
     "home.unfinishedExam": "امتحان لم يكتمل", "home.unfinishedExamSub": "تمت الإجابة عن {a} من {n} · متبقٍ {left}. المؤقت يستمر أثناء غيابك.", "home.resumeExam": "استكمال الامتحان",
     "home.unfinishedTrain": "جلسة تدريب لم تكتمل", "home.unfinishedRevise": "جلسة مراجعة لم تكتمل", "home.answeredOf": "تمت الإجابة عن {a} من {n}",
     "home.trainEyebrow": "تدريب", "home.trainDesc": "تصحيح فوري، وشرح، وطرق للحفظ. تنقّل بحرية بين الأسئلة.", "home.trainBtn": "ابدأ التدريب",
@@ -1684,8 +1709,8 @@ function viewHome(app) {
   app.innerHTML = `<div class="wrap stack">
     ${storageNotice()}
     ${a2hsTip(answered)}
-    <section class="hero"><p class="eyebrow">${t("home.eyebrow")}</p><h1>${t("home.h1")}</h1>
-      <p class="muted" id="herosub">${t("home.sub", {q: qn(Bank.questions.length), t: Bank.topics.length})}</p></section>
+    <section class="hero"><h1>${t("home.h1")}</h1>
+      <p class="muted" id="herosub">${t("home.sub", {q: qn(Bank.questions.length), t: Bank.topics.length})}</p><p class="muted small">${t("home.report")}</p></section>
     ${ex ? `<div class="card rowcard"><span class="rc-icon warn">${ICON.exam}</span><span class="rc-body"><span class="rc-title">${t("home.unfinishedExam")}</span><span class="rc-sub">${t("home.unfinishedExamSub", {a: Object.keys(ex.answers).length, n: ex.qids.length, left: `<span id="resume-left" dir="ltr">${fmtTime(ex.endsAt - now())}</span>`})}</span></span><button class="btn btn-pri btn-sm" id="resume-exam">${t("home.resumeExam")}</button></div>` : ""}
     ${tr ? `<div class="card rowcard"><span class="rc-icon">${ICON.train}</span><span class="rc-body"><span class="rc-title">${t(tr.mode === "revise" ? "home.unfinishedRevise" : "home.unfinishedTrain")}</span><span class="rc-sub">${t("home.answeredOf", {a: Object.keys(tr.answers).length, n: tr.qids.length})}</span></span><button class="btn btn-sec btn-sm" id="resume-train">${t("common.continue")}</button></div>` : ""}
     <section><div class="sechead"><h2>${t("home.modules")}</h2></div><div class="modules">${mods.map(moduleCardHTML).join("")}</div></section>
