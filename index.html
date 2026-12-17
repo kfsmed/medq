@@ -618,6 +618,8 @@ button.kp{cursor:pointer}
 .kp .kpic svg{width:20px;height:20px}
 .ansimg{max-width:100%;border-radius:10px;margin-top:8px;border:1px solid rgba(0,0,0,.12)}
 .bimg{max-width:220px;max-height:140px;border-radius:8px;margin:6px 0;border:1px solid rgba(0,0,0,.12)}
+.qcodelbl{font-weight:600}
+.qcode{font-weight:700;padding:1px 7px;border-radius:6px;background:rgba(0,0,0,.06);user-select:all}
 .scorepill{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:99px;font-size:.8rem;background:rgba(0,0,0,.06)}
 </style>
 </head>
@@ -1938,7 +1940,7 @@ function renderQuestion(keepScroll) {
       ${S.idx < S.qids.length - 1 ? `<button class="btn btn-pri" id="next"><span>${t("s.next")}</span>${ICON.right}</button>` : `<button class="btn btn-pri" id="end">${isExam ? t("s.reviewSubmit") : t("s.finish")}</button>`}
     </div>
   </article>
-  ${q.where.length || q.banks.length > 1 ? (srcLineText(q) ? `<p class="qid qsrc" dir="ltr">${esc(srcLineText(q))}</p>` : "") : `<p class="qid qsrc">${L(q.id + (q.source && Bank.sourceName[q.source] ? " · " + Bank.sourceName[q.source] : ""))}</p>`}`;
+  ${q.where.length || q.banks.length > 1 ? (srcLineText(q) ? `<p class="qid qsrc" dir="ltr">${esc(srcLineText(q))}</p>` : "") : `<p class="qid qsrc"><span class="qcodelbl"><bdi>كود السؤال</bdi> / <bdi dir="ltr">Question code:</bdi></span> <bdi dir="ltr" class="qcode">${esc(q.id)}</bdi>${q.source && Bank.sourceName[q.source] ? ` <span dir="ltr">· ${esc(Bank.sourceName[q.source])}</span>` : ""}</p>`}`;
   $$(".opt", pane).forEach(b => b.onclick = () => { if (!drawing) choose(+b.dataset.o); });
   { const ta = $("#shorttxt"); if (ta && !revealed) { let st = null; const save = () => { const v = ta.value; if (v.trim()) S.answers[id] = {t: v}; else delete S.answers[id]; saveSession(S); renderNav(); };
       ta.addEventListener("input", () => { clearTimeout(st); st = setTimeout(save, 350); }); ta.addEventListener("blur", () => { clearTimeout(st); save(); }); } }
