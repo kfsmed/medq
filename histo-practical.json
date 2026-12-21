@@ -1,0 +1,5198 @@
+{
+"v": 1,
+"credit": "Source: MedZone",
+"groups": {
+"CY": "Cytology",
+"EP": "Epithelium",
+"CT": "Connective tissue",
+"NE": "Nervous tissue",
+"SK": "Skin",
+"KN": "KNU 2026",
+"KF": "KFS 2026"
+},
+"labs": [
+{
+"id": "L-M01",
+"img": "img/hp/m01.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D02",
+"img": "img/hp/d02.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D10",
+"img": "img/hp/d10.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z04",
+"img": "img/hp/z04.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z16",
+"img": "img/hp/z16.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z33",
+"img": "img/hp/z33.webp",
+"slide": "muc",
+"hint": "الأرضية pink شوية.",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": [
+"serous",
+"mucoid"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M02",
+"img": "img/hp/m02.webp",
+"slide": "fat",
+"hint": "الأرضية بيضا، ومفيش أبيض من كده.",
+"parts": [
+{
+"q": "Identify",
+"a": "White adipose C.T.",
+"k": [
+[
+"adipos",
+"fat",
+"unilocular"
+]
+],
+"no": [
+"brown",
+"multilocular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D01",
+"img": "img/hp/d01.webp",
+"slide": "fat",
+"hint": "الأرضية بيضا، ومفيش أبيض من كده.",
+"parts": [
+{
+"q": "Identify",
+"a": "White adipose C.T.",
+"k": [
+[
+"adipos",
+"fat",
+"unilocular"
+]
+],
+"no": [
+"brown",
+"multilocular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D04",
+"img": "img/hp/d04.webp",
+"slide": "fat",
+"hint": "الأرضية بيضا، ومفيش أبيض من كده.",
+"parts": [
+{
+"q": "Identify",
+"a": "White adipose C.T.",
+"k": [
+[
+"adipos",
+"fat",
+"unilocular"
+]
+],
+"no": [
+"brown",
+"multilocular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z22",
+"img": "img/hp/z22.webp",
+"slide": "fat",
+"hint": "الأرضية بيضا، ومفيش أبيض من كده.",
+"parts": [
+{
+"q": "Identify",
+"a": "White adipose C.T.",
+"k": [
+[
+"adipos",
+"fat",
+"unilocular"
+]
+],
+"no": [
+"brown",
+"multilocular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z35",
+"img": "img/hp/z35.webp",
+"slide": "fat",
+"hint": "الأرضية بيضا، ومفيش أبيض من كده.",
+"parts": [
+{
+"q": "Identify",
+"a": "White adipose C.T.",
+"k": [
+[
+"adipos",
+"fat",
+"unilocular"
+]
+],
+"no": [
+"brown",
+"multilocular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M04",
+"img": "img/hp/m04.webp",
+"slide": "cub",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M05",
+"img": "img/hp/m05.webp",
+"slide": "cub",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D15",
+"img": "img/hp/d15.webp",
+"slide": "cub",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z23",
+"img": "img/hp/z23.webp",
+"slide": "cub",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z32",
+"img": "img/hp/z32.webp",
+"slide": "cub",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M06",
+"img": "img/hp/m06.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M07",
+"img": "img/hp/m07.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D03",
+"img": "img/hp/d03.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D05",
+"img": "img/hp/d05.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D19",
+"img": "img/hp/d19.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z11",
+"img": "img/hp/z11.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z25",
+"img": "img/hp/z25.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z31",
+"img": "img/hp/z31.webp",
+"slide": "col",
+"hint": "هتلاقي عمود طالع، أو مثلث أبيض في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": [
+"stratif",
+"pseudo"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M08",
+"img": "img/hp/m08.webp",
+"slide": "squ",
+"hint": "فيه خطوط مموجة. الخطوط دي مش الـ squamous نفسه، ده النسيج اللي تحته.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple squamous epithelium",
+"k": [
+[
+"simple"
+],
+[
+"squam"
+]
+],
+"no": [
+"stratif"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D17",
+"img": "img/hp/d17.webp",
+"slide": "squ",
+"hint": "فيه خطوط مموجة. الخطوط دي مش الـ squamous نفسه، ده النسيج اللي تحته.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple squamous epithelium",
+"k": [
+[
+"simple"
+],
+[
+"squam"
+]
+],
+"no": [
+"stratif"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z24",
+"img": "img/hp/z24.webp",
+"slide": "squ",
+"hint": "فيه خطوط مموجة. الخطوط دي مش الـ squamous نفسه، ده النسيج اللي تحته.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple squamous epithelium",
+"k": [
+[
+"simple"
+],
+[
+"squam"
+]
+],
+"no": [
+"stratif"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z34",
+"img": "img/hp/z34.webp",
+"slide": "squ",
+"hint": "فيه خطوط مموجة. الخطوط دي مش الـ squamous نفسه، ده النسيج اللي تحته.",
+"parts": [
+{
+"q": "Identify",
+"a": "Simple squamous epithelium",
+"k": [
+[
+"simple"
+],
+[
+"squam"
+]
+],
+"no": [
+"stratif"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M09",
+"img": "img/hp/m09.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D06",
+"img": "img/hp/d06.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D13",
+"img": "img/hp/d13.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z06",
+"img": "img/hp/z06.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z18",
+"img": "img/hp/z18.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z39",
+"img": "img/hp/z39.webp",
+"slide": "tra",
+"hint": "طبقات كتير فوق، ولون الطبقة اللي تحت (C.T.) مختلف عن اللي فوق.",
+"parts": [
+{
+"q": "Identify",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M11",
+"img": "img/hp/m11.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D09",
+"img": "img/hp/d09.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D12",
+"img": "img/hp/d12.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z08",
+"img": "img/hp/z08.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z10",
+"img": "img/hp/z10.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z15",
+"img": "img/hp/z15.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z37",
+"img": "img/hp/z37.webp",
+"slide": "ker",
+"hint": "طبقتين: واحدة pink، واللي فوقها شبه شفافة (keratin).",
+"parts": [
+{
+"q": "Identify",
+"a": "Keratinized stratified squamous epithelium",
+"k": [
+[
+"kerat"
+],
+[
+"squam"
+]
+],
+"no": [
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M14",
+"img": "img/hp/m14.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D07",
+"img": "img/hp/d07.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D18",
+"img": "img/hp/d18.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z07",
+"img": "img/hp/z07.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z17",
+"img": "img/hp/z17.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z36",
+"img": "img/hp/z36.webp",
+"slide": "non",
+"hint": "طبقات، وفيه حتة بيضا في النص.",
+"parts": [
+{
+"q": "Identify",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M10",
+"img": "img/hp/m10.webp",
+"slide": "thi",
+"hint": "فيه hair follicle.",
+"parts": [
+{
+"q": "Identify",
+"a": "Thin skin",
+"k": [
+[
+"thin"
+],
+[
+"skin"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D08",
+"img": "img/hp/d08.webp",
+"slide": "thi",
+"hint": "فيه hair follicle.",
+"parts": [
+{
+"q": "Identify",
+"a": "Thin skin",
+"k": [
+[
+"thin"
+],
+[
+"skin"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z27",
+"img": "img/hp/z27.webp",
+"slide": "thi",
+"hint": "فيه hair follicle.",
+"parts": [
+{
+"q": "Identify",
+"a": "Thin skin",
+"k": [
+[
+"thin"
+],
+[
+"skin"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D14",
+"img": "img/hp/d14.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D23",
+"img": "img/hp/d23.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z13",
+"img": "img/hp/z13.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z21",
+"img": "img/hp/z21.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z38",
+"img": "img/hp/z38.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D24",
+"img": "img/hp/d24.webp",
+"slide": "pse",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Pseudostratified columnar ciliated epithelium with goblet cells",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M12",
+"img": "img/hp/m12.webp",
+"slide": "nhe",
+"hint": "دايرتين جنب بعض، واحدة كبيرة وواحدة صغيرة، ولونهم pink.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (H&E)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D22",
+"img": "img/hp/d22.webp",
+"slide": "nhe",
+"hint": "دايرتين جنب بعض، واحدة كبيرة وواحدة صغيرة، ولونهم pink.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (H&E)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z26",
+"img": "img/hp/z26.webp",
+"slide": "nhe",
+"hint": "دايرتين جنب بعض، واحدة كبيرة وواحدة صغيرة، ولونهم pink.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (H&E)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-M13",
+"img": "img/hp/m13.webp",
+"slide": "nos",
+"hint": "دايرتين جنب بعض ولونهم أسود.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (osmic acid)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Osmic acid",
+"k": [
+[
+"osmic",
+"osmium"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D16",
+"img": "img/hp/d16.webp",
+"slide": "nos",
+"hint": "دايرتين جنب بعض ولونهم أسود.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (osmic acid)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Osmic acid",
+"k": [
+[
+"osmic",
+"osmium"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z28",
+"img": "img/hp/z28.webp",
+"slide": "nos",
+"hint": "دايرتين جنب بعض ولونهم أسود.",
+"parts": [
+{
+"q": "Identify",
+"a": "Nerve trunk (osmic acid)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Osmic acid",
+"k": [
+[
+"osmic",
+"osmium"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D11",
+"img": "img/hp/d11.webp",
+"slide": "ser",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Serous acini",
+"k": [
+[
+"serous"
+]
+],
+"no": [
+"mucous"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z01",
+"img": "img/hp/z01.webp",
+"slide": "ser",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Serous acini",
+"k": [
+[
+"serous"
+]
+],
+"no": [
+"mucous"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z02",
+"img": "img/hp/z02.webp",
+"slide": "ser",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Serous acini",
+"k": [
+[
+"serous"
+]
+],
+"no": [
+"mucous"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z03",
+"img": "img/hp/z03.webp",
+"slide": "ser",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Serous acini",
+"k": [
+[
+"serous"
+]
+],
+"no": [
+"mucous"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z14",
+"img": "img/hp/z14.webp",
+"slide": "ser",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Serous acini",
+"k": [
+[
+"serous"
+]
+],
+"no": [
+"mucous"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z29",
+"img": "img/hp/z29.webp",
+"slide": "mcd",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Mucoid C.T.",
+"k": [
+[
+"mucoid"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-D21",
+"img": "img/hp/d21.webp",
+"slide": "ela",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Elastic C.T.",
+"k": [
+[
+"elastic"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z12",
+"img": "img/hp/z12.webp",
+"slide": "tas",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Taste buds",
+"k": [
+[
+"taste"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z19",
+"img": "img/hp/z19.webp",
+"slide": "tas",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Taste buds",
+"k": [
+[
+"taste"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z20",
+"img": "img/hp/z20.webp",
+"slide": "tas",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Taste buds",
+"k": [
+[
+"taste"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "L-Z30",
+"img": "img/hp/z30.webp",
+"slide": "tas",
+"hint": "",
+"parts": [
+{
+"q": "Identify",
+"a": "Taste buds",
+"k": [
+[
+"taste"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+}
+],
+"show": [
+{
+"id": "S-CY01",
+"img": "img/hp/qcy01.webp",
+"group": "CY",
+"w": 968,
+"h": 546,
+"parts": [
+{
+"q": "Red arrows point to",
+"a": "RER (Rough Endoplasmic Reticulum)",
+"k": [
+[
+"rer",
+"rough",
+"r er",
+"granular endo"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow points to",
+"a": "Mitochondria",
+"k": [
+[
+"mitochond"
+]
+],
+"no": []
+},
+{
+"q": "Stain of the organelle at the green arrow",
+"a": "Janus green",
+"k": [
+[
+"janus"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY02",
+"img": "img/hp/qcy02.webp",
+"group": "CY",
+"w": 1056,
+"h": 595,
+"parts": [
+{
+"q": "Green arrows point to",
+"a": "2 cell membranes of 2 adjacent cells",
+"k": [
+[
+"membrane"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to",
+"a": "Intercellular space",
+"k": [
+[
+"intercell",
+"inter cell"
+]
+],
+"no": []
+},
+{
+"q": "Star lies in",
+"a": "Intracellular fluid",
+"k": [
+[
+"intracell",
+"intra cell",
+"cytoplasm",
+"icf"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY03",
+"img": "img/hp/qcy03.webp",
+"group": "CY",
+"w": 952,
+"h": 546,
+"parts": [
+{
+"q": "Molecules in the rectangle are called",
+"a": "Phospholipid bilayer",
+"k": [
+[
+"phospholip",
+"lipid"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY04",
+"img": "img/hp/qcy04.webp",
+"group": "CY",
+"w": 1004,
+"h": 597,
+"parts": [
+{
+"q": "The organelle is called",
+"a": "Mitochondria",
+"k": [
+[
+"mitochond"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrows point to",
+"a": "Cristae",
+"k": [
+[
+"crista"
+]
+],
+"no": []
+},
+{
+"q": "Red arrowhead points to",
+"a": "Matrix",
+"k": [
+[
+"matrix"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY05",
+"img": "img/hp/qcy05.webp",
+"group": "CY",
+"w": 1100,
+"h": 534,
+"parts": [
+{
+"q": "Red arrow points to",
+"a": "Golgi apparatus",
+"k": [
+[
+"golgi"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow points to",
+"a": "Trans face with secretory vesicles",
+"k": [
+[
+"trans face",
+"secretory",
+"=trans"
+]
+],
+"no": []
+},
+{
+"q": "Yellow arrow points to",
+"a": "Cis face with transfer vesicles",
+"k": [
+[
+"cis face",
+"transfer",
+"=cis"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY06",
+"img": "img/hp/qcy06.webp",
+"group": "CY",
+"w": 1100,
+"h": 538,
+"parts": [
+{
+"q": "Name the organelle",
+"a": "SER (Smooth Endoplasmic Reticulum)",
+"k": [
+[
+"ser",
+"smooth",
+"s er"
+]
+],
+"no": []
+},
+{
+"q": "Arrows point to",
+"a": "Cisternae",
+"k": [
+[
+"cistern"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY07",
+"img": "img/hp/qcy07.webp",
+"group": "CY",
+"w": 1100,
+"h": 549,
+"parts": [
+{
+"q": "Identify the organelle",
+"a": "RER (Rough Endoplasmic Reticulum)",
+"k": [
+[
+"rer",
+"rough",
+"r er",
+"granular endo"
+]
+],
+"no": []
+},
+{
+"q": "Arrows point to",
+"a": "Attached ribosomes",
+"k": [
+[
+"ribosom"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY08",
+"img": "img/hp/qcy08.webp",
+"group": "CY",
+"w": 1100,
+"h": 573,
+"parts": [
+{
+"q": "The organelle is called",
+"a": "Centriole",
+"k": [
+[
+"centriol"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to … arranged as",
+"a": "Microtubules arranged as 9 triplets",
+"k": [
+[
+"microtub"
+],
+[
+"triplet"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY09",
+"img": "img/hp/qcy09.webp",
+"group": "CY",
+"w": 1100,
+"h": 506,
+"parts": [
+{
+"q": "This organelle is called",
+"a": "Shaft of cilia",
+"k": [
+[
+"cilia",
+"cilium"
+]
+],
+"no": []
+},
+{
+"q": "Yellow arrow points to",
+"a": "Peripheral doublets (9)",
+"k": [
+[
+"doublet"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrows point to",
+"a": "2 central singlets",
+"k": [
+[
+"singlet",
+"central"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY10",
+"img": "img/hp/qcy10.webp",
+"group": "CY",
+"w": 1100,
+"h": 631,
+"parts": [
+{
+"q": "Blue arrow points to",
+"a": "Nucleolus",
+"k": [
+[
+"nucleolus",
+"nucleoli"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to",
+"a": "Nuclear envelope / membrane",
+"k": [
+[
+"envelope",
+"membrane"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CY11",
+"img": "img/hp/qcy11.webp",
+"group": "CY",
+"w": 1100,
+"h": 700,
+"parts": [
+{
+"q": "Green arrow points to",
+"a": "Euchromatin",
+"k": [
+[
+"euchrom"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to",
+"a": "Peripheral heterochromatin",
+"k": [
+[
+"heterochrom"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP01",
+"img": "img/hp/qep01.webp",
+"group": "EP",
+"w": 1100,
+"h": 506,
+"parts": [
+{
+"q": "The arrows point to",
+"a": "Flat cells with flat nuclei",
+"k": [
+[
+"flat",
+"squam",
+"endothel"
+]
+],
+"no": []
+},
+{
+"q": "Type of epithelium",
+"a": "Simple squamous epithelium",
+"k": [
+[
+"simple"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP02",
+"img": "img/hp/qep02.webp",
+"group": "EP",
+"w": 1100,
+"h": 497,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": []
+},
+{
+"q": "Black arrow points to",
+"a": "Basal lamina",
+"k": [
+[
+"basal lamina",
+"basement"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP03",
+"img": "img/hp/qep03.webp",
+"group": "EP",
+"w": 1100,
+"h": 530,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": []
+},
+{
+"q": "Black arrow points to",
+"a": "Goblet cells",
+"k": [
+[
+"goblet"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP04",
+"img": "img/hp/qep04.webp",
+"group": "EP",
+"w": 1100,
+"h": 500,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Pseudostratified columnar ciliated epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Black arrow points to",
+"a": "Cilia",
+"k": [
+[
+"cilia"
+]
+],
+"no": []
+},
+{
+"q": "Yellow arrows point to",
+"a": "Goblet cells",
+"k": [
+[
+"goblet"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP05",
+"img": "img/hp/qep05.webp",
+"group": "EP",
+"w": 1100,
+"h": 595,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+},
+{
+"q": "1 points to",
+"a": "Squamous (apical) cells",
+"k": [
+[
+"squam",
+"apical"
+]
+],
+"no": []
+},
+{
+"q": "2 points to",
+"a": "Basal cells",
+"k": [
+[
+"basal"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-EP06",
+"img": "img/hp/qep06.webp",
+"group": "EP",
+"w": 1069,
+"h": 552,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Transitional epithelium (Urothelium)",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "1 points to",
+"a": "Dome-shaped surface cells",
+"k": [
+[
+"dome",
+"surface",
+"umbrella"
+]
+],
+"no": []
+},
+{
+"q": "2 points to",
+"a": "Basement membrane",
+"k": [
+[
+"basement",
+"basal"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CT01",
+"img": "img/hp/qct01.webp",
+"group": "CT",
+"w": 978,
+"h": 520,
+"parts": [
+{
+"q": "Name the cell at the arrow",
+"a": "Mast cell",
+"k": [
+[
+"mast"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CT02",
+"img": "img/hp/qct02.webp",
+"group": "CT",
+"w": 822,
+"h": 444,
+"parts": [
+{
+"q": "Type of C.T. proper",
+"a": "Loose (Areolar) C.T. proper",
+"k": [
+[
+"loose",
+"areolar"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CT03",
+"img": "img/hp/qct03.webp",
+"group": "CT",
+"w": 925,
+"h": 500,
+"parts": [
+{
+"q": "Type of tissue",
+"a": "Reticular C.T.",
+"k": [
+[
+"reticul"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Silver stain",
+"k": [
+[
+"silver"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CT04",
+"img": "img/hp/qct04.webp",
+"group": "CT",
+"w": 956,
+"h": 532,
+"parts": [
+{
+"q": "Type of tissue (be specific)",
+"a": "Dense regular white fibrous C.T.",
+"k": [
+[
+"dense",
+"white fib",
+"regular"
+]
+],
+"no": [
+"irregular"
+]
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-CT05",
+"img": "img/hp/qct05.webp",
+"group": "CT",
+"w": 1013,
+"h": 563,
+"parts": [
+{
+"q": "Type of tissue (be specific)",
+"a": "Yellow elastic C.T.",
+"k": [
+[
+"elastic"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Orcein stain",
+"k": [
+[
+"orcein",
+"orecin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-NE01",
+"img": "img/hp/qne01.webp",
+"group": "NE",
+"w": 840,
+"h": 561,
+"parts": [
+{
+"q": "Wavy arrow points to",
+"a": "Satellite cell",
+"k": [
+[
+"satellite"
+]
+],
+"no": []
+},
+{
+"q": "Arrow points to",
+"a": "Unipolar nerve cell",
+"k": [
+[
+"unipolar",
+"nerve cell",
+"neuron"
+]
+],
+"no": []
+},
+{
+"q": "Arrowhead points to",
+"a": "Myelinated nerve fibers",
+"k": [
+[
+"nerve fib",
+"myelin"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-NE02",
+"img": "img/hp/qne02.webp",
+"group": "NE",
+"w": 1100,
+"h": 501,
+"parts": [
+{
+"q": "Wavy arrow points to",
+"a": "Schwann cell nucleus",
+"k": [
+[
+"schwan"
+]
+],
+"no": []
+},
+{
+"q": "Arrow points to",
+"a": "Axon",
+"k": [
+[
+"axon"
+]
+],
+"no": []
+},
+{
+"q": "Arrowhead points to",
+"a": "Endoneurium",
+"k": [
+[
+"endoneur"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-NE03",
+"img": "img/hp/qne03.webp",
+"group": "NE",
+"w": 1089,
+"h": 673,
+"parts": [
+{
+"q": "1",
+"a": "Cell body (Perikaryon)",
+"k": [
+[
+"cell body",
+"perikary",
+"neuron",
+"nerve cell"
+]
+],
+"no": []
+},
+{
+"q": "2",
+"a": "Vesicular nucleus",
+"k": [
+[
+"nucleus"
+]
+],
+"no": []
+},
+{
+"q": "3",
+"a": "Satellite cells",
+"k": [
+[
+"satellite"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-SK01",
+"img": "img/hp/qsk01.webp",
+"group": "SK",
+"w": 1070,
+"h": 530,
+"parts": [
+{
+"q": "Type of skin",
+"a": "Thick skin",
+"k": [
+[
+"thick"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to",
+"a": "Stratum corneum",
+"k": [
+[
+"corneum"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow points to",
+"a": "Dermal papilla",
+"k": [
+[
+"papilla"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow points to",
+"a": "Dermis (reticular layer)",
+"k": [
+[
+"dermis",
+"reticular"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-SK02",
+"img": "img/hp/qsk02.webp",
+"group": "SK",
+"w": 852,
+"h": 554,
+"parts": [
+{
+"q": "Red arrow points to",
+"a": "Stratum corneum",
+"k": [
+[
+"corneum"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow points to",
+"a": "Stratum granulosum",
+"k": [
+[
+"granulos"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow points to",
+"a": "Stratum spinosum",
+"k": [
+[
+"spinos"
+]
+],
+"no": []
+},
+{
+"q": "Yellow arrow points to",
+"a": "Stratum basale",
+"k": [
+[
+"basale"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-SK03",
+"img": "img/hp/qsk03.webp",
+"group": "SK",
+"w": 959,
+"h": 574,
+"parts": [
+{
+"q": "Type of skin",
+"a": "Thin skin",
+"k": [
+[
+"thin"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow points to",
+"a": "Sebaceous gland",
+"k": [
+[
+"sebac"
+]
+],
+"no": []
+},
+{
+"q": "Black arrow points to",
+"a": "Hair follicle",
+"k": [
+[
+"hair",
+"follic"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-SK04",
+"img": "img/hp/qsk04.webp",
+"group": "SK",
+"w": 1100,
+"h": 670,
+"parts": [
+{
+"q": "1",
+"a": "Stratum basale",
+"k": [
+[
+"basale"
+]
+],
+"no": []
+},
+{
+"q": "2",
+"a": "Stratum spinosum",
+"k": [
+[
+"spinos"
+]
+],
+"no": []
+},
+{
+"q": "3",
+"a": "Stratum granulosum",
+"k": [
+[
+"granulos"
+]
+],
+"no": []
+},
+{
+"q": "4",
+"a": "Stratum lucidum",
+"k": [
+[
+"lucid"
+]
+],
+"no": []
+},
+{
+"q": "5",
+"a": "Stratum corneum",
+"k": [
+[
+"corneum"
+]
+],
+"no": []
+},
+{
+"q": "6",
+"a": "Papillary layer of dermis",
+"k": [
+[
+"papilla"
+]
+],
+"no": []
+},
+{
+"q": "7",
+"a": "Reticular layer of dermis",
+"k": [
+[
+"reticul"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN01",
+"img": "img/hp/qkn01.webp",
+"group": "KN",
+"w": 1020,
+"h": 550,
+"parts": [
+{
+"q": "Identify section",
+"a": "Euchromatic nucleus",
+"k": [
+[
+"nucleus"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow",
+"a": "Nucleolus",
+"k": [
+[
+"nucleolus"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN02",
+"img": "img/hp/qkn02.webp",
+"group": "KN",
+"w": 1099,
+"h": 473,
+"parts": [
+{
+"q": "Identify section",
+"a": "Multilocular adipose tissue (Brown fat)",
+"k": [
+[
+"multiloc",
+"brown"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow",
+"a": "Multilocular adipocyte (brown fat cell)",
+"k": [
+[
+"multiloc",
+"brown",
+"adipocyt",
+"fat cell"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN03",
+"img": "img/hp/qkn03.webp",
+"group": "KN",
+"w": 918,
+"h": 522,
+"parts": [
+{
+"q": "Identify section",
+"a": "Loose (Areolar) C.T.",
+"k": [
+[
+"loose",
+"areolar"
+]
+],
+"no": []
+},
+{
+"q": "Orange arrow",
+"a": "Mast cell",
+"k": [
+[
+"mast"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN04",
+"img": "img/hp/qkn04.webp",
+"group": "KN",
+"w": 1096,
+"h": 561,
+"parts": [
+{
+"q": "Identify structure",
+"a": "Mitochondria",
+"k": [
+[
+"mitochond"
+]
+],
+"no": []
+},
+{
+"q": "Green arrow",
+"a": "Cristae",
+"k": [
+[
+"crista"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN05",
+"img": "img/hp/qkn05.webp",
+"group": "KN",
+"w": 1100,
+"h": 347,
+"parts": [
+{
+"q": "A",
+"a": "SER (Smooth Endoplasmic Reticulum)",
+"k": [
+[
+"ser",
+"smooth",
+"s er"
+]
+],
+"no": []
+},
+{
+"q": "B",
+"a": "Simple columnar epithelium",
+"k": [
+[
+"simple"
+],
+[
+"column"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN06",
+"img": "img/hp/qkn06.webp",
+"group": "KN",
+"w": 1100,
+"h": 550,
+"parts": [
+{
+"q": "Identify section",
+"a": "Thick skin",
+"k": [
+[
+"thick"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow",
+"a": "Stratum corneum",
+"k": [
+[
+"corneum"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN07",
+"img": "img/hp/qkn07.webp",
+"group": "KN",
+"w": 1100,
+"h": 542,
+"parts": [
+{
+"q": "Identify section",
+"a": "RER (Rough Endoplasmic Reticulum)",
+"k": [
+[
+"rer",
+"rough",
+"r er",
+"granular endo"
+]
+],
+"no": []
+},
+{
+"q": "Red arrow",
+"a": "Attached ribosomes",
+"k": [
+[
+"ribosom"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN08",
+"img": "img/hp/qkn08.webp",
+"group": "KN",
+"w": 1100,
+"h": 424,
+"parts": [
+{
+"q": "A",
+"a": "Multivesicular bodies (2ry lysosomes)",
+"k": [
+[
+"multivesic",
+"lysosom"
+]
+],
+"no": []
+},
+{
+"q": "B: type of epithelium",
+"a": "Non-keratinized stratified squamous epithelium",
+"k": [
+[
+"non kerat",
+"nonkerat",
+"unkerat",
+"un kerat",
+"not kerat",
+"non-kerat"
+],
+[
+"squam"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN09",
+"img": "img/hp/qkn09.webp",
+"group": "KN",
+"w": 961,
+"h": 593,
+"parts": [
+{
+"q": "Identify section",
+"a": "Cell body (Perikaryon)",
+"k": [
+[
+"cell body",
+"perikary",
+"neuron",
+"nerve cell",
+"ganglion"
+]
+],
+"no": []
+},
+{
+"q": "Identify 2",
+"a": "Vesicular nucleus",
+"k": [
+[
+"nucleus"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN10",
+"img": "img/hp/qkn10.webp",
+"group": "KN",
+"w": 1100,
+"h": 442,
+"parts": [
+{
+"q": "A",
+"a": "Mitochondria",
+"k": [
+[
+"mitochond"
+]
+],
+"no": []
+},
+{
+"q": "B",
+"a": "2 cell membranes of 2 adjacent cells",
+"k": [
+[
+"membrane"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN11",
+"img": "img/hp/qkn11.webp",
+"group": "KN",
+"w": 859,
+"h": 644,
+"parts": [
+{
+"q": "Identify section",
+"a": "Pseudostratified columnar ciliated epithelium",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow",
+"a": "Cilia",
+"k": [
+[
+"cilia"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN12",
+"img": "img/hp/qkn12.webp",
+"group": "KN",
+"w": 973,
+"h": 541,
+"parts": [
+{
+"q": "Identify section",
+"a": "Yellow elastic tissue",
+"k": [
+[
+"elastic"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Orcein stain",
+"k": [
+[
+"orcein",
+"orecin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN13",
+"img": "img/hp/qkn13.webp",
+"group": "KN",
+"w": 1029,
+"h": 515,
+"parts": [
+{
+"q": "Identify section",
+"a": "Fat cells stained with Sudan III",
+"k": [
+[
+"fat",
+"adipos"
+]
+],
+"no": []
+},
+{
+"q": "Stain",
+"a": "Sudan III",
+"k": [
+[
+"sudan"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KN14",
+"img": "img/hp/qkn14.webp",
+"group": "KN",
+"w": 1100,
+"h": 525,
+"parts": [
+{
+"q": "A",
+"a": "Centriole",
+"k": [
+[
+"centriol"
+]
+],
+"no": []
+},
+{
+"q": "B",
+"a": "Loose areolar C.T.",
+"k": [
+[
+"loose",
+"areolar"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF01",
+"img": "img/hp/qkf01.webp",
+"group": "KF",
+"w": 1040,
+"h": 637,
+"parts": [
+{
+"q": "Identify structure",
+"a": "Golgi apparatus",
+"k": [
+[
+"golgi"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow",
+"a": "Parallel saccules (cisternae)",
+"k": [
+[
+"saccul",
+"cistern"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF02",
+"img": "img/hp/qkf02.webp",
+"group": "KF",
+"w": 1100,
+"h": 401,
+"parts": [
+{
+"q": "A",
+"a": "Nissl granules in neuron",
+"k": [
+[
+"nissl",
+"nissel",
+"neuron",
+"nerve cell"
+]
+],
+"no": []
+},
+{
+"q": "B",
+"a": "Plasma cell",
+"k": [
+[
+"plasma"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF03",
+"img": "img/hp/qkf03.webp",
+"group": "KF",
+"w": 1100,
+"h": 387,
+"parts": [
+{
+"q": "A: orange arrow",
+"a": "Microvilli with actin filaments",
+"k": [
+[
+"microvill",
+"actin"
+]
+],
+"no": []
+},
+{
+"q": "B: type of epithelial tissue",
+"a": "Simple cubical epithelium",
+"k": [
+[
+"simple"
+],
+[
+"cubical",
+"cuboid",
+"cubic"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF04",
+"img": "img/hp/qkf04.webp",
+"group": "KF",
+"w": 1100,
+"h": 480,
+"parts": [
+{
+"q": "A: identify structure",
+"a": "Centriole",
+"k": [
+[
+"centriol"
+]
+],
+"no": []
+},
+{
+"q": "B: type of epithelium",
+"a": "Pseudostratified columnar ciliated epithelium with goblet cells",
+"k": [
+[
+"pseudo"
+],
+[
+"column",
+"ciliat",
+"strat"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF05",
+"img": "img/hp/qkf05.webp",
+"group": "KF",
+"w": 1100,
+"h": 491,
+"parts": [
+{
+"q": "A: green arrow",
+"a": "Supranuclear Golgi apparatus stained with silver",
+"k": [
+[
+"golgi"
+]
+],
+"no": []
+},
+{
+"q": "B: type of C.T.",
+"a": "Elastic C.T.",
+"k": [
+[
+"elastic"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF06",
+"img": "img/hp/qkf06.webp",
+"group": "KF",
+"w": 1100,
+"h": 472,
+"parts": [
+{
+"q": "A: identify cell",
+"a": "Mast cell",
+"k": [
+[
+"mast"
+]
+],
+"no": []
+},
+{
+"q": "B: type of acini",
+"a": "Mucous acini",
+"k": [
+[
+"mucous",
+"mucus"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF07",
+"img": "img/hp/qkf07.webp",
+"group": "KF",
+"w": 619,
+"h": 569,
+"parts": [
+{
+"q": "Identify structure",
+"a": "Nerve trunk (H&E)",
+"k": [
+[
+"nerve"
+]
+],
+"no": []
+},
+{
+"q": "Blue arrow points to",
+"a": "Perineurium",
+"k": [
+[
+"perineur"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF08",
+"img": "img/hp/qkf08.webp",
+"group": "KF",
+"w": 879,
+"h": 475,
+"parts": [
+{
+"q": "Type of tissue",
+"a": "Reticular C.T.",
+"k": [
+[
+"reticul"
+]
+],
+"no": []
+},
+{
+"q": "Special stain",
+"a": "Silver stain",
+"k": [
+[
+"silver"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF09",
+"img": "img/hp/qkf09.webp",
+"group": "KF",
+"w": 1100,
+"h": 419,
+"parts": [
+{
+"q": "A: identify section",
+"a": "Multivesicular bodies",
+"k": [
+[
+"multivesic"
+]
+],
+"no": []
+},
+{
+"q": "B: identify section",
+"a": "Dense regular white fibrous C.T.",
+"k": [
+[
+"dense",
+"white fib",
+"regular"
+]
+],
+"no": [
+"irregular"
+]
+}
+]
+},
+{
+"id": "S-KF10",
+"img": "img/hp/qkf10.webp",
+"group": "KF",
+"w": 1100,
+"h": 513,
+"parts": [
+{
+"q": "A: blue arrow",
+"a": "Collagen fibers (in areolar C.T.)",
+"k": [
+[
+"collagen"
+]
+],
+"no": []
+},
+{
+"q": "B: black arrows",
+"a": "Flat cells with flat nuclei",
+"k": [
+[
+"flat",
+"squam",
+"endothel"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF11",
+"img": "img/hp/qkf11.webp",
+"group": "KF",
+"w": 769,
+"h": 449,
+"parts": [
+{
+"q": "Type of epithelium",
+"a": "Transitional epithelium",
+"k": [
+[
+"transition",
+"urotheli"
+]
+],
+"no": []
+},
+{
+"q": "Star points to",
+"a": "Lamina propria",
+"k": [
+[
+"propria"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF12",
+"img": "img/hp/qkf12.webp",
+"group": "KF",
+"w": 1100,
+"h": 522,
+"parts": [
+{
+"q": "Identify section",
+"a": "Stored food (CHO)",
+"k": [
+[
+"stored",
+"glycogen",
+"=cho",
+"carbohyd"
+]
+],
+"no": []
+},
+{
+"q": "Stain of the left photo",
+"a": "H&E",
+"k": [
+[
+"h&e",
+"h & e",
+"h+e",
+"h + e",
+"=he",
+"=h e",
+"hematox",
+"haematox",
+"eosin"
+]
+],
+"no": []
+},
+{
+"q": "Stain of the right photo",
+"a": "Best's Carmine",
+"k": [
+[
+"carmin"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF13",
+"img": "img/hp/qkf13.webp",
+"group": "KF",
+"w": 1100,
+"h": 466,
+"parts": [
+{
+"q": "A: stain",
+"a": "Sudan III",
+"k": [
+[
+"sudan"
+]
+],
+"no": []
+},
+{
+"q": "B: stain",
+"a": "Osmic acid",
+"k": [
+[
+"osmic",
+"osmium"
+]
+],
+"no": []
+}
+]
+},
+{
+"id": "S-KF14",
+"img": "img/hp/qkf14.webp",
+"group": "KF",
+"w": 1100,
+"h": 474,
+"parts": [
+{
+"q": "A: identify structure",
+"a": "Autolysosomes engulfing old mitochondria",
+"k": [
+[
+"autolyso",
+"autophag",
+"lysosom"
+]
+],
+"no": []
+},
+{
+"q": "B: curved arrow",
+"a": "Schwann cell nucleus",
+"k": [
+[
+"schwan"
+]
+],
+"no": []
+}
+]
+}
+]
+}

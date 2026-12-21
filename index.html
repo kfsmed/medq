@@ -646,6 +646,34 @@ h2,h3{font-weight:600;letter-spacing:0}
 .hero{padding:8px 0 6px}
 .hero h1{margin-bottom:6px}
 .wrap.stack>section+section{margin-top:12px}
+
+/* ===== Histology Practical (labs & data show) ===== */
+.hp{max-width:720px}
+.hp-stage{background:#000;border-radius:12px;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.hp-stage img{display:block;width:auto;max-width:100%;height:min(46vh,380px);aspect-ratio:1;object-fit:contain}
+.hp-stage.show{background:#fff;border:1px solid var(--border)}
+.hp-stage.show img{width:100%;height:auto;max-height:52vh;aspect-ratio:auto}
+.hp-open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.hp-open img{margin:0 auto}
+.hp-parts{display:grid;gap:12px;margin:16px 0}
+.hp-parts label,.hp-pq{display:block;font:600 .9rem/1.4 var(--font-sans);margin:0 0 6px;text-align:left}
+.hp-parts .input{font-family:var(--font-sans);text-align:left}
+.hp-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.hp-top .timer{margin-inline-start:auto}
+.hp-pt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;direction:ltr;padding:10px 12px;border-radius:10px;border:1px solid var(--error);background:var(--error-soft);color:var(--text);font:inherit;cursor:pointer}
+.hp-pt.on{border-color:var(--success);background:var(--success-soft)}
+.hp-pt .ico{color:var(--error-text);margin-top:2px}
+.hp-pt.on .ico{color:var(--success-text)}
+.hp-pt b{display:block;font-weight:600}
+.hp-pt small{display:block;color:var(--text-secondary);font-size:.85rem;overflow-wrap:anywhere}
+.hp-res{display:grid;gap:14px}
+.hp-res .hp-stage img{height:200px}
+.hp-res .hp-stage.show img{height:auto;max-height:260px}
+.hp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hp-zoom{position:fixed;inset:0;z-index:90;background:#000;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
+.hp-zoom img{display:block;width:230%;max-width:none;margin:64px 0 24px}
+@media (min-width:800px){.hp-zoom img{width:100%}}
+.hp-zoom button{position:fixed;top:calc(12px + var(--safe-t));inset-inline-end:12px;z-index:91;background:#fff;color:#14283f}
 </style>
 </head>
 <body>
@@ -1432,7 +1460,7 @@ const cdir = s => /[\u0600-\u06FF]/.test(String(s||"")) ? "rtl" : "ltr";
 const autoDir = s => `<span dir="auto" class="content-auto">${esc(s)}</span>`;
 
 // ---------- views ----------
-const VIEWS = ["home", "module", "practice", "exam", "revise", "bank", "maps", "history", "results", "session"];
+const VIEWS = ["home", "module", "practice", "exam", "revise", "bank", "maps", "history", "results", "session", "hp"];
 let viewAttemptId = null;
 function go(v) { if (location.hash !== "#" + v) location.hash = v; else render(); }
 window.addEventListener("hashchange", () => render());
@@ -1466,7 +1494,7 @@ function viewMaps(app) {
 
 function navHTML(cur, bottom) {
   const items = [["home","nav.home",ICON.home],["practice","nav.practice",ICON.train],["exam","nav.exam",ICON.exam],["bank","nav.bank",ICON.bank]].concat(Bank.mindmaps && Bank.mindmaps.length ? [["maps","nav.maps",ICON.maps]] : [], [["history","nav.history",ICON.hist]]);
-  const map = {revise: "practice", results: "history", module: "home"};
+  const map = {revise: "practice", results: "history", module: "home", hp: "home"};
   const c = map[cur] || cur;
   return items.map(([v,l,ic]) => `<button class="navlink" data-go="${v}" ${c===v ? 'aria-current="page"' : ""}>${bottom ? ic : ""}<span>${t(l)}</span></button>`).join("");
 }
@@ -1475,20 +1503,21 @@ function render(keepScroll) {
   let v = (location.hash || "#home").slice(1), sub = "";
   if (v.indexOf("/") > 0) { sub = decodeURIComponent(v.slice(v.indexOf("/") + 1)); v = v.slice(0, v.indexOf("/")); }
   if (VIEWS.indexOf(v) < 0) v = "home";
-  MAPSUB = sub;
+  MAPSUB = sub; hpStop();
+  if (v !== "hp") HPS = null;
   if (v !== "session" && S) { trackTime(); saveSession(S); clearInterval(timerInt); timerInt = null; S = null; setDrawing(false); }
   if (v === "session" && !S) { const ex = getActive("active.exam"), tr = getActive("active.train"); if (ex) S = ex; else if (tr) S = tr; else v = "home"; }
   if (inkPad) { inkPad.destroy(); inkPad = null; }
   if (v !== "session" && inkQ) { inkQ.destroy(); inkQ = null; }
-  const inSession = v === "session";
+  const inSession = v === "session" || (v === "hp" && !!HPS && !HPS.done);
   $("#apphead").classList.toggle("hide", inSession);
   $("#bottomnav").classList.toggle("hide", inSession);
   $("#footer").classList.toggle("hide", inSession);
   document.body.classList.toggle("has-bottomnav", !inSession);
   $("#topnav").innerHTML = navHTML(v, false); $("#bottomnav").innerHTML = navHTML(v, true);
   const app = $("#app"), y = window.scrollY;
-  ({home: viewHome, module: viewModule, practice: viewPractice, exam: viewExamSetup, revise: viewRevise, bank: viewBank, maps: viewMaps, history: viewHistory, results: viewResults, session: viewSession})[v](app);
-  if (!(v === "maps" && MAPSUB)) document.title = v === "home" ? t("app.title") : t("title." + v);
+  ({home: viewHome, module: viewModule, practice: viewPractice, exam: viewExamSetup, revise: viewRevise, bank: viewBank, maps: viewMaps, history: viewHistory, results: viewResults, session: viewSession, hp: viewHP})[v](app);
+  if (!(v === "maps" && MAPSUB)) document.title = v === "home" ? t("app.title") : v === "hp" ? "Histology Practical — MedQore" : t("title." + v);
   applyTheme();
   if (keepScroll === true) { try { window.scrollTo(0, y); } catch(e) {} } else if (!inSession) scrollTopSafe();
 }
@@ -1714,6 +1743,7 @@ function viewHome(app) {
     ${ex ? `<div class="card rowcard"><span class="rc-icon warn">${ICON.exam}</span><span class="rc-body"><span class="rc-title">${t("home.unfinishedExam")}</span><span class="rc-sub">${t("home.unfinishedExamSub", {a: Object.keys(ex.answers).length, n: ex.qids.length, left: `<span id="resume-left" dir="ltr">${fmtTime(ex.endsAt - now())}</span>`})}</span></span><button class="btn btn-pri btn-sm" id="resume-exam">${t("home.resumeExam")}</button></div>` : ""}
     ${tr ? `<div class="card rowcard"><span class="rc-icon">${ICON.train}</span><span class="rc-body"><span class="rc-title">${t(tr.mode === "revise" ? "home.unfinishedRevise" : "home.unfinishedTrain")}</span><span class="rc-sub">${t("home.answeredOf", {a: Object.keys(tr.answers).length, n: tr.qids.length})}</span></span><button class="btn btn-sec btn-sm" id="resume-train">${t("common.continue")}</button></div>` : ""}
     <section><div class="sechead"><h2>${t("home.modules")}</h2></div><div class="modules">${mods.map(moduleCardHTML).join("")}</div></section>
+    <section>${hpCard()}</section>
     <div class="homegrid">
       ${quickHTML(allTopics, false)}
       <div class="homeside">
@@ -1751,6 +1781,7 @@ function viewModule(app) {
     <div class="seg" role="group" aria-label="${t("mod.subjSel")}"><button type="button" data-sel="all" aria-pressed="${sel === "all"}">${t("mod.all")}</button>${m.topics.map(id => `<button type="button" data-sel="${esc(id)}"${subjAttr(id)} aria-pressed="${sel === id}" dir="ltr">${esc(subjName(id))}</button>`).join("")}</div>
     <div class="subjects">${m.topics.map(id => { const s2 = topicStats([id]);
       return `<button class="subj" data-sel="${esc(id)}"${subjAttr(id)} aria-pressed="${sel === id}">${glyphHTML(id)}<span class="sb"><span class="sn" dir="ltr">${esc(subjName(id))}</span><span class="sm">${s2.n ? t("mod.subjMeta", {q: qn(s2.total), p: pct(s2.c, s2.n)}) : t("mod.subjNew", {q: qn(s2.total)})}</span><span class="progress" aria-hidden="true"${subjAttr(id)}><i style="width:${pct(s2.seen, s2.total)}%"></i></span></span></button>`; }).join("")}</div>
+    ${tids.indexOf("histo") >= 0 ? hpCard() : ""}
     ${decks ? deckPanelHTML(m, tids) : ""}
     <section><div class="sechead"><h2>${t("mod.study", {s: `<bdi dir="ltr">${scopeName}</bdi>`})}</h2><span class="muted small">${qn(st.total)}</span></div>
     <div class="homegrid">${quickHTML(tids, true)}
@@ -2432,6 +2463,138 @@ window.addEventListener("storage", e => {
   if (!e.key || e.key.indexOf("medq.v1.") !== 0) return;
   if (S && e.key === "medq.v1." + slotOf(S.mode)) { const fresh = getActive(slotOf(S.mode)); if (!fresh || fresh.id !== S.id) { S = null; toast(t("s.otherTab")); go("home"); } }
 });
+
+// ---------- Histology Practical: labs (microscopes) & data show ----------
+const HPT = {
+  ar: {title: "Histology Practical", sub: "اتعرّف على الـ Slide واكتب الـ Stain، زي نظام العملي.", card: "Data Show و Labs: Identify و Stain", labs: "Labs", show: "Data Show",
+    labsD: "7 ميكروسكوبات، 30 ثانية لكل واحد. لما الوقت يخلص بينقل لوحده، ومفيش رجوع.", showD: "10 صور عشوائية من غير وقت. الإجابات بتظهر في الآخر.",
+    start: "ابدأ الامتحان", study: "مذاكرة", studyD: "من غير وقت، والإجابة تظهر بعد كل صورة.", all: "الكل", wrong: "اللي غلطت فيه", last: "آخر نتيجة: {s} من {n}",
+    pos: "{i} من {n}", exit: "خروج", next: "التالي", prev: "السابق", finish: "إنهاء", check: "إظهار الإجابة", result: "النتيجة", score: "{s} من {n} إجابة صح",
+    fix: "التصحيح بيتعمل من كلامك. لو شايف إجابتك صح أو غلط، دوس عليها وغيّرها.", yours: "إجابتك: ", empty: "من غير إجابة", again: "امتحان جديد", back: "رجوع لـ Histology Practical",
+    none: "مفيش صور هنا لسه.", leaveT: "تخرج من الامتحان؟", leaveB: "الإجابات اللي كتبتها مش هتتحفظ.", leave: "خروج", hint: "علامة تساعدك: ", loading: "بنحمّل الصور…", fail: "الصور ما اتحمّلتش. اتأكد من النت وجرّب تاني.", retry: "جرّب تاني", zoom: "كبّر الصورة", close: "إغلاق", up: "الوقت خلص", home: "كل المواد"},
+  en: {title: "Histology Practical", sub: "Identify the slide and write its stain, as in the practical.", card: "Data show and labs: identify and stain", labs: "Labs", show: "Data show",
+    labsD: "7 microscopes, 30 seconds each. It moves on when time is up, and you can't go back.", showD: "10 random pictures, no timer. Answers appear at the end.",
+    start: "Start exam", study: "Study", studyD: "No timer. The answer appears after each picture.", all: "All", wrong: "Ones I got wrong", last: "Last result: {s} of {n}",
+    pos: "{i} of {n}", exit: "Exit", next: "Next", prev: "Previous", finish: "Finish", check: "Show answer", result: "Result", score: "{s} of {n} answers correct",
+    fix: "Marked from your words. Tap an answer to correct its mark.", yours: "Your answer: ", empty: "no answer", again: "New exam", back: "Back to Histology Practical",
+    none: "Nothing here yet.", leaveT: "Leave the exam?", leaveB: "The answers you wrote won't be saved.", leave: "Leave", hint: "What to look for: ", loading: "Loading pictures…", fail: "The pictures didn't load. Check your connection and try again.", retry: "Try again", zoom: "Enlarge picture", close: "Close", up: "Time is up", home: "All modules"}
+};
+const hpt = (k, v) => { let s = HPT[LANG === "ar" ? "ar" : "en"][k]; if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => v[x]); return s; };
+const HP_SECS = 30;
+const hpCard = () => `<button class="card rowcard" data-go="hp"><span class="rc-body"><span class="rc-title" dir="ltr" style="text-align:start"><bdi>Histology Practical</bdi></span><span class="rc-sub">${hpt("card")}</span></span><span class="rc-chev">${ICON.right}</span></button>`;
+let HPD = null, HPS = null, hpInt = null;
+async function hpLoad() { if (HPD) return HPD; const r = await fetch("histo-practical.json", {cache: "no-cache", credentials: "omit"}); if (!r.ok) throw new Error("HTTP " + r.status); HPD = await r.json(); return HPD; }
+function hpHit(T, words, alt) { return alt[0] === "=" ? T.indexOf(" " + alt.slice(1) + " ") >= 0 : altHit(T, words, alt); }
+function hpMark(p, text) {
+  const T = normTxt(text), words = T.trim().split(" ").filter(Boolean);
+  if (!words.length || p.no.some(x => T.indexOf(" " + normTxt(x).trim()) >= 0)) return 0;
+  return p.k.every(g => g.some(a => hpHit(T, words, a))) ? 1 : 0;
+}
+const hpStat = () => Store.get("hp", {wrong: {}, last: {}});
+function hpRecord(it, m) { const s = hpStat(); if (m.every(Boolean)) delete s.wrong[it.id]; else s.wrong[it.id] = 1; Store.set("hp", s); }
+function hpStop() { clearInterval(hpInt); hpInt = null; }
+function hpPick(kind) {
+  if (kind === "show") return shuffle(HPD.show).slice(0, 10);
+  const seen = new Set(); return shuffle(shuffle([...new Set(HPD.labs.map(x => x.slide))]).slice(0, 7).map(k => shuffle(HPD.labs.filter(x => x.slide === k))[0])).filter(x => !seen.has(x.id) && seen.add(x.id));
+}
+const hpPool = (kind, f) => { const w = hpStat().wrong; return HPD[kind].filter(x => !f ? true : f === "wrong" ? w[x.id] : x.group === f); };
+function hpPreload(items) { return Promise.all(items.map(x => new Promise((ok, no) => { const i = new Image(); i.onload = ok; i.onerror = no; i.src = x.img; }))); }
+function hpFig(it, zoom) { const lab = it.id[0] === "L", img = `<img src="${esc(it.img)}" alt="" ${it.w ? `width="${it.w}" height="${it.h}"` : ""}>`;
+  return `<div class="hp-stage${lab ? "" : " show"}">${zoom ? `<button type="button" class="hp-open" data-zoom="${esc(it.img)}" aria-label="${hpt("zoom")}">${img}</button>` : img}</div>`; }
+function hpZoom(src) {
+  const el = document.createElement("div"), from = document.activeElement; el.className = "hp-zoom"; el.dir = "ltr"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", hpt("zoom"));
+  el.innerHTML = `<button type="button" class="btn btn-sm">${hpt("close")}</button><img src="${esc(src)}" alt="">`;
+  const off = () => { el.remove(); window.removeEventListener("hashchange", off); if (from && from.isConnected) from.focus(); };
+  $("button", el).onclick = off; el.addEventListener("keydown", e => { if (e.key === "Escape") off(); if (e.key === "Tab") e.preventDefault(); });
+  window.addEventListener("hashchange", off); document.body.appendChild(el); $("button", el).focus();
+}
+function hpBindZoom(root) { $$("[data-zoom]", root).forEach(b => b.onclick = () => hpZoom(b.dataset.zoom)); }
+function hpInputs(it, vals) { return `<div class="hp-parts" dir="ltr">${it.parts.map((p, i) => `<div><label for="hp${i}">${esc(p.q)}</label><input class="input" id="hp${i}" data-hp="${i}" type="text" value="${esc(vals[i] || "")}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="${i < it.parts.length - 1 ? "next" : "done"}"></div>`).join("")}</div>`; }
+function hpBindInputs(app, vals, done) { const f = $$("[data-hp]", app); f.forEach((x, i) => { x.oninput = () => { vals[i] = x.value; }; x.onkeydown = e => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); if (f[i + 1]) f[i + 1].focus(); else done(); } }; }); }
+function hpAnswers(it, vals, m, key) { return `<div class="hp-parts">${it.parts.map((p, i) => `<button type="button" class="hp-pt${m[i] ? " on" : ""}" data-mk="${key}.${i}" aria-pressed="${!!m[i]}"><span class="ico">${m[i] ? ICON.check : ICON.x}</span><span><small>${esc(p.q)}</small><b>${esc(p.a)}</b><small dir="auto">${hpt("yours")}<bdi>${esc((vals[i] || "").trim() || hpt("empty"))}</bdi></small></span></button>`).join("")}</div>${it.hint ? `<p class="notice" dir="rtl" lang="ar"><strong>${HPT.ar.hint}</strong>${esc(it.hint)}</p>` : ""}${hpReport(it)}`; }
+function hpReport(it) { return Bank.reportUrl ? `<a class="icon-btn" data-rep="${it.id}" href="${esc(Bank.reportUrl.replace("{id}", encodeURIComponent(it.id)))}" target="_blank" rel="noopener noreferrer" title="${t("s.reportHint")}">${ICON.flag}<span>${t("s.report")}</span></a>` : ""; }
+function hpBindReport(root) { $$("[data-rep]", root).forEach(a => a.addEventListener("click", () => copyText(a.dataset.rep).then(ok => { if (ok) toast(t("s.reportCopied", {id: a.dataset.rep})); }))); }
+
+function viewHP(app) {
+  hpStop(); const sub = MAPSUB;
+  if (!HPD) {
+    app.innerHTML = `<div class="wrap hp"><p class="muted">${hpt("loading")}</p></div>`;
+    hpLoad().then(() => { if (location.hash.indexOf("#hp") === 0) render(); }).catch(() => { if (location.hash.indexOf("#hp") !== 0) return; app.innerHTML = `<div class="wrap hp stack"><p class="notice warn">${hpt("fail")}</p><button class="btn btn-pri" id="hpretry">${hpt("retry")}</button></div>`; $("#hpretry").onclick = () => render(); });
+    return;
+  }
+  const [mode, kind, f] = sub.split("/");
+  if (mode === "exam" && HPD[kind]) { if (HPS && HPS.kind === kind) return HPS.done ? hpResult(app) : hpExam(app); location.replace("#hp"); return; }
+  HPS = null;
+  if (mode === "study" && HPD[kind]) return hpStudy(app, kind, f || "");
+  const st = hpStat();
+  const card = k => `<section class="card stack"><div><h2 dir="ltr" class="ltrhead">${hpt(k)}</h2><p class="muted">${hpt(k + "D")}</p>${st.last[k] ? `<p class="small">${hpt("last", st.last[k])}</p>` : ""}</div>
+    <div class="row"><button class="btn btn-pri" data-hpx="${k}">${hpt("start")}</button><button class="btn btn-ghost" data-go="hp/study/${k}">${hpt("study")}</button></div></section>`;
+  app.innerHTML = `<div class="wrap hp stack">
+    <div><button class="btn btn-link btn-sm backlink" data-go="module/ah">${ICON.left.replace("<svg", '<svg class="flipx" width="18" height="18"')}<bdi>Anatomy &amp; Histology</bdi></button></div>
+    <div class="pagehead"><h1 dir="ltr" class="ltrhead">${hpt("title")}</h1><p class="muted">${hpt("sub")}</p><p class="muted small ltrhead" dir="ltr">${esc(HPD.credit)}</p></div>
+    ${card("labs")}${card("show")}</div>`;
+  $$("[data-hpx]", app).forEach(b => b.onclick = () => hpStart(b.dataset.hpx, b));
+}
+async function hpStart(kind, btn) {
+  const items = hpPick(kind), from = location.hash; if (btn) { btn.disabled = true; btn.textContent = hpt("loading"); }
+  try { await hpPreload(items); } catch (e) { toast(hpt("fail")); if (location.hash === from) render(true); return; }
+  if (location.hash !== from) return;
+  HPS = {kind, items, i: 0, vals: items.map(() => []), marks: null, done: false, ends: 0}; go("hp/exam/" + kind);
+}
+function hpNext(app) {
+  const s = HPS; if (s.i < s.items.length - 1) { s.i++; s.ends = 0; hpExam(app); scrollTopSafe(); return; }
+  hpStop(); s.done = true; s.marks = s.items.map((it, i) => it.parts.map((p, j) => hpMark(p, s.vals[i][j] || ""))); s.items.forEach((it, i) => hpRecord(it, s.marks[i])); hpSaveLast(); render();
+}
+function hpSaveLast() { const s = HPS, a = s.marks.flat(), st = hpStat(); st.last[s.kind] = {s: a.filter(Boolean).length, n: a.length}; Store.set("hp", st); }
+function hpExam(app) {
+  hpStop(); const s = HPS, it = s.items[s.i], lab = s.kind === "labs", last = s.i === s.items.length - 1;
+  app.innerHTML = `<div class="wrap hp"><div class="hp-top"><button class="btn btn-ghost btn-sm" id="hpexit">${hpt("exit")}</button><span class="qnum">${hpt("pos", {i: s.i + 1, n: s.items.length})}</span>${lab ? `<span class="timer" id="hptime" dir="ltr" role="timer"></span>` : ""}</div>
+    ${hpFig(it, !lab)}${hpInputs(it, s.vals[s.i])}
+    <div class="row">${!lab && s.i ? `<button class="btn btn-ghost" id="hpprev">${hpt("prev")}</button>` : ""}<span class="spacer"></span><button class="btn btn-pri" id="hpnext">${hpt(last ? "finish" : "next")}</button></div></div>`;
+  hpBindInputs(app, s.vals[s.i], () => hpNext(app)); hpBindZoom(app);
+  $("#hpnext").onclick = () => hpNext(app);
+  const pv = $("#hpprev"); if (pv) pv.onclick = () => { s.i--; hpExam(app); scrollTopSafe(); };
+  $("#hpexit").onclick = async () => { if (await confirmDialog(hpt("leaveT"), `<p>${hpt("leaveB")}</p>`, hpt("leave"), "btn-danger")) go("hp"); };
+  if (lab) {
+    if (!s.ends) s.ends = now() + HP_SECS * 1000;
+    const el = $("#hptime"), tick = () => { const left = Math.max(0, Math.ceil((s.ends - now()) / 1000)); el.textContent = fmtTime(left * 1000); el.classList.toggle("low", left <= 10 && left > 5); el.classList.toggle("crit", left <= 5); if (!left) { announce(hpt("up")); hpNext(app); } };
+    hpInt = setInterval(tick, 250); tick();
+    if (FINE_POINTER) $("#hp0").focus();
+  }
+}
+function hpResult(app) {
+  const s = HPS, a = s.marks.flat();
+  app.innerHTML = `<div class="wrap hp stack"><div class="pagehead"><h1>${hpt("result")}</h1><p id="hpscore"><strong>${hpt("score", {s: a.filter(Boolean).length, n: a.length})}</strong></p><p class="muted small">${hpt("fix")}</p></div>
+    <div class="hp-res">${s.items.map((it, i) => `<section class="card">${`<p class="qnum">${i + 1}</p>`}${hpFig(it, true)}${hpAnswers(it, s.vals[i], s.marks[i], i)}</section>`).join("")}</div>
+    <div class="row"><button class="btn btn-pri" id="hpagain">${hpt("again")}</button><button class="btn btn-ghost" data-go="hp">${hpt("back")}</button></div></div>`;
+  hpBindZoom(app); hpBindReport(app);
+  $$("[data-mk]", app).forEach(b => b.onclick = () => { const [i, j] = b.dataset.mk.split(".").map(Number); s.marks[i][j] = s.marks[i][j] ? 0 : 1; hpRecord(s.items[i], s.marks[i]); hpSaveLast(); hpFlip(b, s.marks[i][j]); const x = s.marks.flat(); $("#hpscore").innerHTML = `<strong>${hpt("score", {s: x.filter(Boolean).length, n: x.length})}</strong>`; });
+  $("#hpagain").onclick = async e => { const k = s.kind, items = hpPick(k); e.target.disabled = true; try { await hpPreload(items); } catch (x) { toast(hpt("fail")); e.target.disabled = false; return; } if (HPS !== s) return; HPS = {kind: k, items, i: 0, vals: items.map(() => []), marks: null, done: false, ends: 0}; render(); scrollTopSafe(); };
+}
+function hpFlip(b, on) { b.classList.toggle("on", !!on); b.setAttribute("aria-pressed", String(!!on)); $(".ico", b).innerHTML = on ? ICON.check : ICON.x; }
+function hpStudy(app, kind, f) {
+  const wrongN = hpPool(kind, "wrong").length, groups = kind === "show" ? Object.entries(HPD.groups) : [];
+  const chip = (v, l, n) => `<button type="button" class="chip" data-f="${v}" aria-pressed="${v === f}">${l} <span dir="ltr">(${n})</span></button>`;
+  const items = f ? hpPool(kind, f) : shuffle(hpPool(kind, "")); let i = 0;
+  app.innerHTML = `<div class="wrap hp stack"><div><button class="btn btn-link btn-sm backlink" data-go="hp">${ICON.left.replace("<svg", '<svg class="flipx" width="18" height="18"')}<bdi>${hpt("title")}</bdi></button></div>
+    <div class="pagehead"><h1>${hpt("study")} <bdi>${hpt(kind)}</bdi></h1><p class="muted">${hpt("studyD")}</p></div>
+    <div class="hp-chips">${chip("", hpt("all"), HPD[kind].length)}${groups.map(([k, n]) => chip(k, `<bdi>${esc(n)}</bdi>`, hpPool(kind, k).length)).join("")}${chip("wrong", hpt("wrong"), wrongN)}</div><div id="hpbox"></div></div>`;
+  $$("[data-f]", app).forEach(b => b.onclick = () => go("hp/study/" + kind + (b.dataset.f ? "/" + b.dataset.f : "")));
+  const box = $("#hpbox"), mem = {};
+  const draw = () => {
+    if (!items.length) { box.innerHTML = `<p class="notice">${hpt("none")}</p>`; return; }
+    const it = items[i], m = mem[i] || (mem[i] = {v: [], k: null});
+    box.innerHTML = `<div class="card"><p class="qnum">${hpt("pos", {i: i + 1, n: items.length})}</p>${hpFig(it, true)}${m.k ? hpAnswers(it, m.v, m.k, 0) : hpInputs(it, m.v)}
+      <div class="row" style="margin-top:12px"><button class="btn btn-ghost" id="hpp" ${i ? "" : "disabled"}>${hpt("prev")}</button><span class="spacer"></span>${m.k ? "" : `<button class="btn btn-pri" id="hpc">${hpt("check")}</button>`}<button class="btn ${m.k ? "btn-pri" : "btn-ghost"}" id="hpn" ${i < items.length - 1 ? "" : "disabled"}>${hpt("next")}</button></div></div>`;
+    hpBindZoom(box); hpBindReport(box);
+    const check = () => { m.k = it.parts.map((p, j) => hpMark(p, m.v[j] || "")); hpRecord(it, m.k); draw(); const b = $("#hpn", box); if (b && !b.disabled) b.focus({preventScroll: true}); };
+    if (m.k) $$("[data-mk]", box).forEach(b => b.onclick = () => { const j = +b.dataset.mk.split(".")[1]; m.k[j] = m.k[j] ? 0 : 1; hpRecord(it, m.k); hpFlip(b, m.k[j]); });
+    else { hpBindInputs(box, m.v, check); $("#hpc").onclick = check; }
+    const mv = d => { i += d; draw(); box.scrollIntoView({block: "start"}); window.scrollBy(0, -76); };
+    $("#hpp").onclick = () => mv(-1); $("#hpn").onclick = () => mv(1);
+  };
+  draw();
+}
 
 // ---------- boot ----------
 (async function boot() {
