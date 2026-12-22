@@ -674,6 +674,21 @@ h2,h3{font-weight:600;letter-spacing:0}
 .hp-zoom img{display:block;width:230%;max-width:none;margin:64px 0 24px}
 @media (min-width:800px){.hp-zoom img{width:100%}}
 .hp-zoom button{position:fixed;top:calc(12px + var(--safe-t));inset-inline-end:12px;z-index:91;background:#fff;color:#14283f}
+.hp-task{padding:28px 18px;margin-bottom:16px}
+.hp-task h2{font-size:1.35rem;margin:6px 0}
+.hp-name{font-size:1.05rem;margin:6px 0 10px}
+.hp-pt.none{border-color:var(--border-strong);background:var(--surface-sunken);cursor:default}
+.hp-pt.none .ico{color:var(--text-secondary)}
+.hp-ask{font-weight:600;margin:14px 0 8px}
+.hp-ok[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:var(--on-accent)}
+.hp-no[aria-pressed="true"]{background:var(--error);border-color:var(--error);color:var(--on-accent)}
+.hp-end{font-size:1.15rem;text-align:center}
+.hp-pt.pt-d:not(.on){border-color:var(--border-strong);background:var(--surface)}
+.hp-pt.pt-d .ico{border:1.5px solid var(--border-input);border-radius:5px;width:22px;height:22px;margin-top:0}
+.hp-pt.pt-d.on .ico{border-color:var(--success)}
+div.hp-pt{cursor:default}
+.hp-foot{margin-top:16px}
+.hpscore{font-weight:700}
 </style>
 </head>
 <body>
@@ -2466,17 +2481,19 @@ window.addEventListener("storage", e => {
 
 // ---------- Histology Practical: labs (microscopes) & data show ----------
 const HPT = {
-  ar: {title: "Histology Practical", sub: "اتعرّف على الـ Slide واكتب الـ Stain، زي نظام العملي.", card: "Data Show و Labs: Identify و Stain", labs: "Labs", show: "Data Show",
+  ar: {title: "Histology Practical", sub: "اتعرّف على الـ Slide واكتب الـ Stain، زي نظام العملي.", card: "Data Show و Drawing و Labs", labs: "Labs", show: "Data Show",
     labsD: "7 ميكروسكوبات، 30 ثانية لكل واحد. لما الوقت يخلص بينقل لوحده، ومفيش رجوع.", showD: "10 صور عشوائية من غير وقت. الإجابات بتظهر في الآخر.",
-    start: "ابدأ الامتحان", study: "مذاكرة", studyD: "من غير وقت، والإجابة تظهر بعد كل صورة.", all: "الكل", wrong: "اللي غلطت فيه", last: "آخر نتيجة: {s} من {n}",
+    draw: "Drawing", drawD: "رسمتين: واحدة EM وواحدة LM. ارسم على ورقة، وقارن بالأصلية، وبعدها سلّم.", full: "امتحان كامل", fullD: "Data Show، وبعده الرسم، وبعده Labs، زي ترتيب الامتحان.", onPaper: "ارسمها على ورقة", EM: "بالقلم الرصاص", LM: "بالأحمر والأزرق", showDraw: "إظهار الرسمة الأصلية", toLabs: "ابدأ Labs", ticks: "علّم على البيانات اللي حطيتها في رسمتك:", judge: "قارن رسمتك بالأصلية:", dOk: "رسمتي صح", dNo: "رسمتي خطأ", has: "موجودة في رسمتك", miss: "ناقصة في رسمتك", submit: "تسليم",
+    start: "ابدأ الامتحان", study: "ابدأ التدريب", studyH: "تدريب", mExam: "وضع الامتحان", mTrain: "وضع التدريب", mode: "اختار الوضع", trainD: "من غير وقت، والإجابة تظهر بعد كل صورة.", showT: "اختار موضوع أو امتحان سابق، أو حلّ الكل.", drawT: "الـ 10 رسومات. ارسم، وبعدها شوف الرسمة.", labsT: "كل صور الميكروسكوب من غير عداد.", all: "الكل", wrong: "اللي غلطت فيه", last: "آخر نتيجة: {s} من {n}",
     pos: "{i} من {n}", exit: "خروج", next: "التالي", prev: "السابق", finish: "إنهاء", check: "إظهار الإجابة", result: "النتيجة", score: "{s} من {n} إجابة صح",
-    fix: "التصحيح بيتعمل من كلامك. لو شايف إجابتك صح أو غلط، دوس عليها وغيّرها.", yours: "إجابتك: ", empty: "من غير إجابة", again: "امتحان جديد", back: "رجوع لـ Histology Practical",
+    fix: "التصحيح بيتعمل من كلامك. لو شايف إجابتك صح أو غلط، دوس عليها وغيّرها.", yours: "إجابتك: ", empty: "ما اتجاوبش عليها", again: "امتحان جديد", back: "رجوع لـ Histology Practical",
     none: "مفيش صور هنا لسه.", leaveT: "تخرج من الامتحان؟", leaveB: "الإجابات اللي كتبتها مش هتتحفظ.", leave: "خروج", hint: "علامة تساعدك: ", loading: "بنحمّل الصور…", fail: "الصور ما اتحمّلتش. اتأكد من النت وجرّب تاني.", retry: "جرّب تاني", zoom: "كبّر الصورة", close: "إغلاق", up: "الوقت خلص", home: "كل المواد"},
-  en: {title: "Histology Practical", sub: "Identify the slide and write its stain, as in the practical.", card: "Data show and labs: identify and stain", labs: "Labs", show: "Data show",
+  en: {title: "Histology Practical", sub: "Identify the slide and write its stain, as in the practical.", card: "Data show, drawing and labs", labs: "Labs", show: "Data show",
     labsD: "7 microscopes, 30 seconds each. It moves on when time is up, and you can't go back.", showD: "10 random pictures, no timer. Answers appear at the end.",
-    start: "Start exam", study: "Study", studyD: "No timer. The answer appears after each picture.", all: "All", wrong: "Ones I got wrong", last: "Last result: {s} of {n}",
+    draw: "Drawing", drawD: "Two drawings: one EM and one LM. Draw on paper, then compare with the model.", full: "Full exam", fullD: "Data show, then drawing, then labs, in the exam's order.", onPaper: "Draw it on paper", EM: "in pencil", LM: "in red and blue", showDraw: "Show the drawing", toLabs: "Start labs", ticks: "Tick the labels you put on your drawing:", judge: "Compare your drawing with the original:", dOk: "My drawing is right", dNo: "My drawing is wrong", has: "On your drawing", miss: "Missing from your drawing", submit: "Submit",
+    start: "Start exam", study: "Start training", studyH: "Training:", mExam: "Exam mode", mTrain: "Training mode", mode: "Choose a mode", trainD: "No timer. The answer appears after each picture.", showT: "Pick a topic or a past exam, or do them all.", drawT: "All 10 drawings. Draw, then see the drawing.", labsT: "Every microscope picture, no timer.", all: "All", wrong: "Ones I got wrong", last: "Last result: {s} of {n}",
     pos: "{i} of {n}", exit: "Exit", next: "Next", prev: "Previous", finish: "Finish", check: "Show answer", result: "Result", score: "{s} of {n} answers correct",
-    fix: "Marked from your words. Tap an answer to correct its mark.", yours: "Your answer: ", empty: "no answer", again: "New exam", back: "Back to Histology Practical",
+    fix: "Marked from your words. Tap an answer to correct its mark.", yours: "Your answer: ", empty: "Not answered", again: "New exam", back: "Back to Histology Practical",
     none: "Nothing here yet.", leaveT: "Leave the exam?", leaveB: "The answers you wrote won't be saved.", leave: "Leave", hint: "What to look for: ", loading: "Loading pictures…", fail: "The pictures didn't load. Check your connection and try again.", retry: "Try again", zoom: "Enlarge picture", close: "Close", up: "Time is up", home: "All modules"}
 };
 const hpt = (k, v) => { let s = HPT[LANG === "ar" ? "ar" : "en"][k]; if (v) s = s.replace(/\{(\w+)\}/g, (m, x) => v[x]); return s; };
@@ -2493,7 +2510,20 @@ function hpMark(p, text) {
 const hpStat = () => Store.get("hp", {wrong: {}, last: {}});
 function hpRecord(it, m) { const s = hpStat(); if (m.every(Boolean)) delete s.wrong[it.id]; else s.wrong[it.id] = 1; Store.set("hp", s); }
 function hpStop() { clearInterval(hpInt); hpInt = null; }
+const hpKind = k => k === "full" || !!HPD[k] && k !== "groups";
+const hpScore = (k, a) => hpt("score", {s: a.filter(Boolean).length, n: a.length});
+function hpTicks(it, v) { const z = it.parts.length - 1; return `${z ? `<p class="hp-ask">${hpt("ticks")}</p><div class="hp-parts">${it.parts.slice(0, z).map((p, i) => `<button type="button" class="hp-pt pt-d${v[i] ? " on" : ""}" data-tk="${i}" aria-pressed="${!!v[i]}"><span class="ico">${v[i] ? ICON.check : ""}</span><b>${esc(p.a)}</b></button>`).join("")}</div>` : ""}
+  <p class="hp-ask">${hpt("judge")}</p><div class="row"><button type="button" class="chip hp-ok" data-jd="1" aria-pressed="${v[z] === 1}">${hpt("dOk")}</button><button type="button" class="chip hp-no" data-jd="0" aria-pressed="${v[z] === 0}">${hpt("dNo")}</button></div>`; }
+function hpBindTicks(root, it, v, changed) {
+  $$("[data-tk]", root).forEach(b => b.onclick = () => { const i = +b.dataset.tk; v[i] = v[i] ? 0 : 1; b.classList.toggle("on", !!v[i]); b.setAttribute("aria-pressed", String(!!v[i])); $(".ico", b).innerHTML = v[i] ? ICON.check : ""; changed(); });
+  $$("[data-jd]", root).forEach(b => b.onclick = () => { v[it.parts.length - 1] = +b.dataset.jd; $$("[data-jd]", root).forEach(x => x.setAttribute("aria-pressed", String(x === b))); changed(); });
+}
+const hpJudged = (it, v) => v[it.parts.length - 1] != null;
+const hpDone = (it, v) => it.parts.map((p, i) => it.name ? (v[i] ? 1 : 0) : hpMark(p, v[i] || ""));
+const hpTask = it => `<div class="card hp-task"><p class="muted">${hpt("onPaper")} <strong>${hpt(it.type)}</strong></p><h2 dir="ltr" class="ltrhead">${esc(it.name)}</h2><p class="muted small" dir="ltr">${it.type}</p></div>`;
 function hpPick(kind) {
+  if (kind === "full") return hpPick("show").concat(hpPick("draw"), hpPick("labs"));
+  if (kind === "draw") return ["EM", "LM"].map(ty => shuffle(HPD.draw.filter(x => x.type === ty))[0]);
   if (kind === "show") return shuffle(HPD.show).slice(0, 10);
   const seen = new Set(); return shuffle(shuffle([...new Set(HPD.labs.map(x => x.slide))]).slice(0, 7).map(k => shuffle(HPD.labs.filter(x => x.slide === k))[0])).filter(x => !seen.has(x.id) && seen.add(x.id));
 }
@@ -2511,7 +2541,7 @@ function hpZoom(src) {
 function hpBindZoom(root) { $$("[data-zoom]", root).forEach(b => b.onclick = () => hpZoom(b.dataset.zoom)); }
 function hpInputs(it, vals) { return `<div class="hp-parts" dir="ltr">${it.parts.map((p, i) => `<div><label for="hp${i}">${esc(p.q)}</label><input class="input" id="hp${i}" data-hp="${i}" type="text" value="${esc(vals[i] || "")}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="${i < it.parts.length - 1 ? "next" : "done"}"></div>`).join("")}</div>`; }
 function hpBindInputs(app, vals, done) { const f = $$("[data-hp]", app); f.forEach((x, i) => { x.oninput = () => { vals[i] = x.value; }; x.onkeydown = e => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); if (f[i + 1]) f[i + 1].focus(); else done(); } }; }); }
-function hpAnswers(it, vals, m, key) { return `<div class="hp-parts">${it.parts.map((p, i) => `<button type="button" class="hp-pt${m[i] ? " on" : ""}" data-mk="${key}.${i}" aria-pressed="${!!m[i]}"><span class="ico">${m[i] ? ICON.check : ICON.x}</span><span><small>${esc(p.q)}</small><b>${esc(p.a)}</b><small dir="auto">${hpt("yours")}<bdi>${esc((vals[i] || "").trim() || hpt("empty"))}</bdi></small></span></button>`).join("")}</div>${it.hint ? `<p class="notice" dir="rtl" lang="ar"><strong>${HPT.ar.hint}</strong>${esc(it.hint)}</p>` : ""}${hpReport(it)}`; }
+function hpAnswers(it, vals, m, key) { if (it.name) return `<div class="hp-parts">${it.parts.map((p, i) => `<div class="hp-pt${m[i] ? " on" : ""}"><span class="ico">${m[i] ? ICON.check : ICON.x}</span><span>${p.a ? `<b>${esc(p.a)}</b><small dir="auto">${hpt(m[i] ? "has" : "miss")}</small>` : `<b dir="auto">${hpt(m[i] ? "dOk" : "dNo")}</b>`}</span></div>`).join("")}</div>${hpReport(it)}`; return `<div class="hp-parts">${it.parts.map((p, i) => !(vals[i] || "").trim() ? `<div class="hp-pt none"><span class="ico">${ICON.minus}</span><span><small>${esc(p.q)}</small><b>${esc(p.a)}</b><small dir="auto">${hpt("empty")}</small></span></div>` : `<button type="button" class="hp-pt${m[i] ? " on" : ""}" data-mk="${key}.${i}" aria-pressed="${!!m[i]}"><span class="ico">${m[i] ? ICON.check : ICON.x}</span><span><small>${esc(p.q)}</small><b>${esc(p.a)}</b><small dir="auto">${hpt("yours")}<bdi>${esc(vals[i].trim())}</bdi></small></span></button>`).join("")}</div>${it.hint ? `<p class="notice" dir="rtl" lang="ar"><strong>${HPT.ar.hint}</strong>${esc(it.hint)}</p>` : ""}${hpReport(it)}`; }
 function hpReport(it) { return Bank.reportUrl ? `<a class="icon-btn" data-rep="${it.id}" href="${esc(Bank.reportUrl.replace("{id}", encodeURIComponent(it.id)))}" target="_blank" rel="noopener noreferrer" title="${t("s.reportHint")}">${ICON.flag}<span>${t("s.report")}</span></a>` : ""; }
 function hpBindReport(root) { $$("[data-rep]", root).forEach(a => a.addEventListener("click", () => copyText(a.dataset.rep).then(ok => { if (ok) toast(t("s.reportCopied", {id: a.dataset.rep})); }))); }
 
@@ -2523,16 +2553,19 @@ function viewHP(app) {
     return;
   }
   const [mode, kind, f] = sub.split("/");
-  if (mode === "exam" && HPD[kind]) { if (HPS && HPS.kind === kind) return HPS.done ? hpResult(app) : hpExam(app); location.replace("#hp"); return; }
+  if (mode === "exam" && hpKind(kind)) { if (HPS && HPS.kind === kind) return HPS.done ? hpResult(app) : hpExam(app); location.replace("#hp"); return; }
   HPS = null;
   if (mode === "study" && HPD[kind]) return hpStudy(app, kind, f || "");
   const st = hpStat();
-  const card = k => `<section class="card stack"><div><h2 dir="ltr" class="ltrhead">${hpt(k)}</h2><p class="muted">${hpt(k + "D")}</p>${st.last[k] ? `<p class="small">${hpt("last", st.last[k])}</p>` : ""}</div>
-    <div class="row"><button class="btn btn-pri" data-hpx="${k}">${hpt("start")}</button><button class="btn btn-ghost" data-go="hp/study/${k}">${hpt("study")}</button></div></section>`;
+  const train = mode === "train";
+  const card = k => `<section class="card stack"><div><h2 class="ltrhead">${hpt(k)}</h2><p class="muted">${hpt(k + (train ? "T" : "D"))}</p>${!train && st.last[k] ? `<p class="small">${hpt("last", st.last[k])}</p>` : ""}</div>
+    <div class="row">${train ? `<button class="btn btn-pri" data-go="hp/study/${k}">${hpt("study")}</button>` : `<button class="btn btn-pri" data-hpx="${k}">${hpt("start")}</button>`}</div></section>`;
   app.innerHTML = `<div class="wrap hp stack">
     <div><button class="btn btn-link btn-sm backlink" data-go="module/ah">${ICON.left.replace("<svg", '<svg class="flipx" width="18" height="18"')}<bdi>Anatomy &amp; Histology</bdi></button></div>
     <div class="pagehead"><h1 dir="ltr" class="ltrhead">${hpt("title")}</h1><p class="muted">${hpt("sub")}</p><p class="muted small ltrhead" dir="ltr">${esc(HPD.credit)}</p></div>
-    ${card("labs")}${card("show")}</div>`;
+    <div class="seg" role="group" aria-label="${hpt("mode")}"><button type="button" data-hpm="hp" aria-pressed="${!train}">${hpt("mExam")}</button><button type="button" data-hpm="hp/train" aria-pressed="${train}">${hpt("mTrain")}</button></div>
+    ${train ? `<p class="muted small">${hpt("trainD")}</p>` : card("full")}${card("show")}${card("draw")}${card("labs")}</div>`;
+  $$("[data-hpm]", app).forEach(b => b.onclick = () => go(b.dataset.hpm));
   $$("[data-hpx]", app).forEach(b => b.onclick = () => hpStart(b.dataset.hpx, b));
 }
 async function hpStart(kind, btn) {
@@ -2543,16 +2576,18 @@ async function hpStart(kind, btn) {
 }
 function hpNext(app) {
   const s = HPS; if (s.i < s.items.length - 1) { s.i++; s.ends = 0; hpExam(app); scrollTopSafe(); return; }
-  hpStop(); s.done = true; s.marks = s.items.map((it, i) => it.parts.map((p, j) => hpMark(p, s.vals[i][j] || ""))); s.items.forEach((it, i) => hpRecord(it, s.marks[i])); hpSaveLast(); render();
+  hpStop(); s.done = true; s.marks = s.items.map((it, i) => hpDone(it, s.vals[i])); s.items.forEach((it, i) => hpRecord(it, s.marks[i])); hpSaveLast(); render();
 }
-function hpSaveLast() { const s = HPS, a = s.marks.flat(), st = hpStat(); st.last[s.kind] = {s: a.filter(Boolean).length, n: a.length}; Store.set("hp", st); }
+function hpSaveLast() { const s = HPS, a = s.marks.flat(), st = hpStat();  st.last[s.kind] = {s: a.filter(Boolean).length, n: a.length}; Store.set("hp", st); }
 function hpExam(app) {
-  hpStop(); const s = HPS, it = s.items[s.i], lab = s.kind === "labs", last = s.i === s.items.length - 1;
+  hpStop(); const s = HPS, it = s.items[s.i], ty = it.id[0], v = s.vals[s.i], open = ty === "D" && v.open, lab = ty === "L", nx = s.items[s.i + 1], last = s.i === s.items.length - 1;
   app.innerHTML = `<div class="wrap hp"><div class="hp-top"><button class="btn btn-ghost btn-sm" id="hpexit">${hpt("exit")}</button><span class="qnum">${hpt("pos", {i: s.i + 1, n: s.items.length})}</span>${lab ? `<span class="timer" id="hptime" dir="ltr" role="timer"></span>` : ""}</div>
-    ${hpFig(it, !lab)}${hpInputs(it, s.vals[s.i])}
-    <div class="row">${!lab && s.i ? `<button class="btn btn-ghost" id="hpprev">${hpt("prev")}</button>` : ""}<span class="spacer"></span><button class="btn btn-pri" id="hpnext">${hpt(last ? "finish" : "next")}</button></div></div>`;
+    ${ty === "D" ? (open ? `<div class="card"><h2 dir="ltr" class="ltrhead hp-name">${esc(it.name)}</h2>${hpFig(it, true)}${hpTicks(it, v)}</div>` : hpTask(it)) : hpFig(it, !lab) + hpInputs(it, s.vals[s.i])}
+    <div class="row hp-foot">${!lab && s.i ? `<button class="btn btn-ghost" id="hpprev">${hpt("prev")}</button>` : ""}<span class="spacer"></span><button class="btn btn-pri" id="hpnext">${hpt(ty === "D" && !open ? "showDraw" : last ? "submit" : ty === "D" && nx.id[0] === "L" ? "toLabs" : "next")}</button></div></div>`;
   hpBindInputs(app, s.vals[s.i], () => hpNext(app)); hpBindZoom(app);
-  $("#hpnext").onclick = () => hpNext(app);
+  const nb = $("#hpnext");
+  if (ty === "D" && !open) nb.onclick = () => { v.open = true; hpExam(app); scrollTopSafe(); };
+  else { nb.onclick = () => hpNext(app); if (open) { const ok = () => { nb.disabled = !hpJudged(it, v); }; hpBindTicks(app, it, v, ok); ok(); } }
   const pv = $("#hpprev"); if (pv) pv.onclick = () => { s.i--; hpExam(app); scrollTopSafe(); };
   $("#hpexit").onclick = async () => { if (await confirmDialog(hpt("leaveT"), `<p>${hpt("leaveB")}</p>`, hpt("leave"), "btn-danger")) go("hp"); };
   if (lab) {
@@ -2564,11 +2599,13 @@ function hpExam(app) {
 }
 function hpResult(app) {
   const s = HPS, a = s.marks.flat();
-  app.innerHTML = `<div class="wrap hp stack"><div class="pagehead"><h1>${hpt("result")}</h1><p id="hpscore"><strong>${hpt("score", {s: a.filter(Boolean).length, n: a.length})}</strong></p><p class="muted small">${hpt("fix")}</p></div>
-    <div class="hp-res">${s.items.map((it, i) => `<section class="card">${`<p class="qnum">${i + 1}</p>`}${hpFig(it, true)}${hpAnswers(it, s.vals[i], s.marks[i], i)}</section>`).join("")}</div>
+  app.innerHTML = `<div class="wrap hp stack"><div class="pagehead"><h1>${hpt("result")}</h1><p class="hpscore" id="hpscore">${hpScore(s.kind, a)}</p>${s.kind === "draw" ? "" : `<p class="muted small">${hpt("fix")}</p>`}</div>
+    <div class="hp-res">${s.items.map((it, i) => `<section class="card"><p class="qnum">${i + 1}</p>${it.name ? `<h2 dir="ltr" class="ltrhead hp-name">${esc(it.name)}</h2>` : ""}${hpFig(it, true)}${hpAnswers(it, s.vals[i], s.marks[i], i)}</section>`).join("")}</div>
+    ${a.length > 1 ? `<p class="hpscore hp-end" aria-live="polite">${hpScore(s.kind, a)}</p>` : ""}
     <div class="row"><button class="btn btn-pri" id="hpagain">${hpt("again")}</button><button class="btn btn-ghost" data-go="hp">${hpt("back")}</button></div></div>`;
   hpBindZoom(app); hpBindReport(app);
-  $$("[data-mk]", app).forEach(b => b.onclick = () => { const [i, j] = b.dataset.mk.split(".").map(Number); s.marks[i][j] = s.marks[i][j] ? 0 : 1; hpRecord(s.items[i], s.marks[i]); hpSaveLast(); hpFlip(b, s.marks[i][j]); const x = s.marks.flat(); $("#hpscore").innerHTML = `<strong>${hpt("score", {s: x.filter(Boolean).length, n: x.length})}</strong>`; });
+  const score = () => $$(".hpscore", app).forEach(x => { x.innerHTML = hpScore(s.kind, s.marks.flat()); });
+  $$("[data-mk]", app).forEach(b => b.onclick = () => { const [i, j] = b.dataset.mk.split(".").map(Number); s.marks[i][j] = s.marks[i][j] ? 0 : 1; hpRecord(s.items[i], s.marks[i]); hpSaveLast(); hpFlip(b, s.marks[i][j]); score(); });
   $("#hpagain").onclick = async e => { const k = s.kind, items = hpPick(k); e.target.disabled = true; try { await hpPreload(items); } catch (x) { toast(hpt("fail")); e.target.disabled = false; return; } if (HPS !== s) return; HPS = {kind: k, items, i: 0, vals: items.map(() => []), marks: null, done: false, ends: 0}; render(); scrollTopSafe(); };
 }
 function hpFlip(b, on) { b.classList.toggle("on", !!on); b.setAttribute("aria-pressed", String(!!on)); $(".ico", b).innerHTML = on ? ICON.check : ICON.x; }
@@ -2576,18 +2613,19 @@ function hpStudy(app, kind, f) {
   const wrongN = hpPool(kind, "wrong").length, groups = kind === "show" ? Object.entries(HPD.groups) : [];
   const chip = (v, l, n) => `<button type="button" class="chip" data-f="${v}" aria-pressed="${v === f}">${l} <span dir="ltr">(${n})</span></button>`;
   const items = f ? hpPool(kind, f) : shuffle(hpPool(kind, "")); let i = 0;
-  app.innerHTML = `<div class="wrap hp stack"><div><button class="btn btn-link btn-sm backlink" data-go="hp">${ICON.left.replace("<svg", '<svg class="flipx" width="18" height="18"')}<bdi>${hpt("title")}</bdi></button></div>
-    <div class="pagehead"><h1>${hpt("study")} <bdi>${hpt(kind)}</bdi></h1><p class="muted">${hpt("studyD")}</p></div>
+  app.innerHTML = `<div class="wrap hp stack"><div><button class="btn btn-link btn-sm backlink" data-go="hp/train">${ICON.left.replace("<svg", '<svg class="flipx" width="18" height="18"')}<bdi>${hpt("title")}</bdi></button></div>
+    <div class="pagehead"><h1>${hpt("studyH")} <bdi>${hpt(kind)}</bdi></h1><p class="muted">${hpt(kind + "T")}</p></div>
     <div class="hp-chips">${chip("", hpt("all"), HPD[kind].length)}${groups.map(([k, n]) => chip(k, `<bdi>${esc(n)}</bdi>`, hpPool(kind, k).length)).join("")}${chip("wrong", hpt("wrong"), wrongN)}</div><div id="hpbox"></div></div>`;
   $$("[data-f]", app).forEach(b => b.onclick = () => go("hp/study/" + kind + (b.dataset.f ? "/" + b.dataset.f : "")));
   const box = $("#hpbox"), mem = {};
   const draw = () => {
     if (!items.length) { box.innerHTML = `<p class="notice">${hpt("none")}</p>`; return; }
     const it = items[i], m = mem[i] || (mem[i] = {v: [], k: null});
-    box.innerHTML = `<div class="card"><p class="qnum">${hpt("pos", {i: i + 1, n: items.length})}</p>${hpFig(it, true)}${m.k ? hpAnswers(it, m.v, m.k, 0) : hpInputs(it, m.v)}
-      <div class="row" style="margin-top:12px"><button class="btn btn-ghost" id="hpp" ${i ? "" : "disabled"}>${hpt("prev")}</button><span class="spacer"></span>${m.k ? "" : `<button class="btn btn-pri" id="hpc">${hpt("check")}</button>`}<button class="btn ${m.k ? "btn-pri" : "btn-ghost"}" id="hpn" ${i < items.length - 1 ? "" : "disabled"}>${hpt("next")}</button></div></div>`;
+    box.innerHTML = `<div class="card"><p class="qnum">${hpt("pos", {i: i + 1, n: items.length})}</p>${it.name ? (m.k ? `<h2 dir="ltr" class="ltrhead hp-name">${esc(it.name)}</h2>${hpFig(it, true)}${hpTicks(it, m.v)}${hpReport(it)}` : hpTask(it)) : hpFig(it, true) + (m.k ? hpAnswers(it, m.v, m.k, 0) : hpInputs(it, m.v))}
+      <div class="row" style="margin-top:12px"><button class="btn btn-ghost" id="hpp" ${i ? "" : "disabled"}>${hpt("prev")}</button><span class="spacer"></span>${m.k ? "" : `<button class="btn btn-pri" id="hpc">${hpt(it.name ? "showDraw" : "check")}</button>`}<button class="btn ${m.k ? "btn-pri" : "btn-ghost"}" id="hpn" ${i < items.length - 1 ? "" : "disabled"}>${hpt("next")}</button></div></div>`;
     hpBindZoom(box); hpBindReport(box);
-    const check = () => { m.k = it.parts.map((p, j) => hpMark(p, m.v[j] || "")); hpRecord(it, m.k); draw(); const b = $("#hpn", box); if (b && !b.disabled) b.focus({preventScroll: true}); };
+    const check = () => { m.k = hpDone(it, m.v); if (!it.name) hpRecord(it, m.k); draw(); const b = $("#hpn", box); if (b && !b.disabled) b.focus({preventScroll: true}); };
+    if (m.k && it.name) hpBindTicks(box, it, m.v, () => { if (hpJudged(it, m.v)) hpRecord(it, m.k = hpDone(it, m.v)); });
     if (m.k) $$("[data-mk]", box).forEach(b => b.onclick = () => { const j = +b.dataset.mk.split(".")[1]; m.k[j] = m.k[j] ? 0 : 1; hpRecord(it, m.k); hpFlip(b, m.k[j]); });
     else { hpBindInputs(box, m.v, check); $("#hpc").onclick = check; }
     const mv = d => { i += d; draw(); box.scrollIntoView({block: "start"}); window.scrollBy(0, -76); };
