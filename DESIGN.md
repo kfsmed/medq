@@ -40,3 +40,4 @@ The site should feel calm and serious, like an exam paper — not a game, not an
 ## Process
 - Change one thing at a time and show the owner a screenshot (light + dark, phone width ~390px) before publishing.
 - The site is built by patching the original `index.html` with `tools/patch.py` (kept outside this repo); `calm.css` holds these style rules.
+- After any change to `index.html`, the question files or `img/`, run `python3 tools/offline_list.py` and commit `offline.json`, so saved offline copies update.
