@@ -1772,7 +1772,7 @@ function viewHome(app) {
     ${ex ? `<div class="card rowcard"><span class="rc-icon warn">${ICON.exam}</span><span class="rc-body"><span class="rc-title">${t("home.unfinishedExam")}</span><span class="rc-sub">${t("home.unfinishedExamSub", {a: Object.keys(ex.answers).length, n: ex.qids.length, left: `<span id="resume-left" dir="ltr">${fmtTime(ex.endsAt - now())}</span>`})}</span></span><button class="btn btn-pri btn-sm" id="resume-exam">${t("home.resumeExam")}</button></div>` : ""}
     ${tr ? `<div class="card rowcard"><span class="rc-icon">${ICON.train}</span><span class="rc-body"><span class="rc-title">${t(tr.mode === "revise" ? "home.unfinishedRevise" : "home.unfinishedTrain")}</span><span class="rc-sub">${t("home.answeredOf", {a: Object.keys(tr.answers).length, n: tr.qids.length})}</span></span><button class="btn btn-sec btn-sm" id="resume-train">${t("common.continue")}</button></div>` : ""}
     <section><div class="sechead"><h2>${t("home.modules")}</h2></div><div class="modules">${mods.map(moduleCardHTML).join("")}</div></section>
-    <section class="stack">${hpCard("ap")}${hpCard("hp")}</section>
+    <section class="stack">${hpCard("hp")}${hpCard("ap")}</section>
     <div class="homegrid">
       ${quickHTML(allTopics, false)}
       <div class="homeside">
@@ -1810,7 +1810,7 @@ function viewModule(app) {
     <div class="seg" role="group" aria-label="${t("mod.subjSel")}"><button type="button" data-sel="all" aria-pressed="${sel === "all"}">${t("mod.all")}</button>${m.topics.map(id => `<button type="button" data-sel="${esc(id)}"${subjAttr(id)} aria-pressed="${sel === id}" dir="ltr">${esc(subjName(id))}</button>`).join("")}</div>
     <div class="subjects">${m.topics.map(id => { const s2 = topicStats([id]);
       return `<button class="subj" data-sel="${esc(id)}"${subjAttr(id)} aria-pressed="${sel === id}">${glyphHTML(id)}<span class="sb"><span class="sn" dir="ltr">${esc(subjName(id))}</span><span class="sm">${s2.n ? t("mod.subjMeta", {q: qn(s2.total), p: pct(s2.c, s2.n)}) : t("mod.subjNew", {q: qn(s2.total)})}</span><span class="progress" aria-hidden="true"${subjAttr(id)}><i style="width:${pct(s2.seen, s2.total)}%"></i></span></span></button>`; }).join("")}</div>
-    ${tids.indexOf("histo") >= 0 ? hpCard("ap") + hpCard("hp") : ""}
+    ${tids.indexOf("histo") >= 0 ? hpCard("hp") + hpCard("ap") : ""}
     ${decks ? deckPanelHTML(m, tids) : ""}
     <section><div class="sechead"><h2>${t("mod.study", {s: `<bdi dir="ltr">${scopeName}</bdi>`})}</h2><span class="muted small">${qn(st.total)}</span></div>
     <div class="homegrid">${quickHTML(tids, true)}
