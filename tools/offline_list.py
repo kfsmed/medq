@@ -1,6 +1,6 @@
 """Rebuild offline.json (files + versions for the offline download). Run from the repo root after any change to the site."""
 import hashlib, json, os
-files = ["index.html", "questions.json", "histo-practical.json", "anat-practical.json"]
+files = [f for f in ("index.html", "questions.json", "histo-practical.json", "anat-practical.json") if os.path.exists(f)]
 for d, _, names in os.walk("img"):
     files += [os.path.join(d, n).replace(os.sep, "/") for n in names]
 out = {("./" if f == "index.html" else f): hashlib.sha1(open(f, "rb").read()).hexdigest()[:10] for f in sorted(files)}
