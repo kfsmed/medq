@@ -116,6 +116,22 @@
 "img/ep61d.webp": "d719827791",
 "img/ep61e.webp": "b32974bcf0",
 "img/ep61f.webp": "b74b548599",
+"img/ex-cdna.webp": "b823a43673",
+"img/ex-cycler.webp": "7a0d021034",
+"img/ex-dads.webp": "e31b6f6b15",
+"img/ex-fmab.webp": "66df85b503",
+"img/ex-gaucher.webp": "d6a282793e",
+"img/ex-gel24.webp": "5c373fff85",
+"img/ex-infant.webp": "ba5aa46cdc",
+"img/ex-lanes.webp": "80d0397fad",
+"img/ex-parents.webp": "565c663a4d",
+"img/ex-ped-ad.webp": "9304805351",
+"img/ex-ped-ar.webp": "29a8094969",
+"img/ex-ped-dimples.webp": "05b96a0121",
+"img/ex-ped-dmd.webp": "80fd38d77d",
+"img/ex-rflp-3m.webp": "fdb658cc32",
+"img/ex-rflp-dom.webp": "a6c16094e7",
+"img/ex-sanger-b.webp": "1ff8d149ac",
 "img/hp/d01.webp": "1a12173529",
 "img/hp/d02.webp": "9951d22490",
 "img/hp/d03.webp": "81a68475ea",
@@ -412,7 +428,7 @@
 "img/x85.webp": "494a39c0da",
 "img/x87.webp": "c874a53c1d",
 "img/x88.webp": "7eeccf5814",
-"./": "a2a63a9b98",
-"questions.json": "508af8d18e"
+"./": "6df1214bd5",
+"questions.json": "ffb1f1f2b0"
 }
 }
