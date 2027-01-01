@@ -13,7 +13,7 @@ The site should feel calm and serious, like an exam paper — not a game, not an
 - Mistakes are normal and said with confidence: every question has a report button.
 - Use the general (masculine) form for the student, not the feminine form.
 - Home copy (keep unless the owner changes it):
-  - h1: «ذاكر العملي سؤال سؤال.»
+  - h1: «الفاينل، سؤال سؤال.»
   - sub: «حلّ، وارجع للأسئلة اللي غلطت فيها.»
   - small: «كل سؤال تحته زرار بلاغ. عينك على أي غلطة بتخلّي البنك أدق للكل.»
 
